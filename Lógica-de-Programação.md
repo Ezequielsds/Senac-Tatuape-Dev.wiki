@@ -179,3 +179,1441 @@ Ela organiza o computador em partes principais:
 A grande ideia desse modelo é que o computador armazena dados e instruções na memória.
 
 Ou seja, o computador não guarda apenas informações, mas também os comandos que dizem o que fazer com essas informações.
+# Modelo básico
+
+Entrada → Processamento → Saída
+
+Esse é o princípio fundamental da informática.
+
+# Entrada, Processamento e Saída
+
+Esse é um dos conceitos mais importantes da computação.
+
+Todo sistema computacional funciona, de forma geral, com três etapas:
+
+**Entrada → Processamento → Saída**
+
+## Entrada
+
+A entrada é tudo aquilo que o sistema recebe.
+
+### Exemplos:
+
+* Teclado
+* Mouse
+* Microfone
+* Câmera
+* Arquivo
+* Dados digitados pelo usuário
+
+Em programação, entrada pode ser um número, um texto, uma opção escolhida ou qualquer informação fornecida ao programa.
+
+## Processamento
+
+O processamento é o momento em que o computador trabalha com os dados recebidos.
+
+Ele pode:
+
+* Fazer cálculos.
+* Comparar informações.
+* Tomar decisões.
+* Organizar dados.
+* Executar comandos.
+
+### Exemplo:
+
+```text
+Número 1 = 10
+Número 2 = 20
+Processamento = 10 + 20
+```
+
+## Saída
+
+A saída é o resultado final depois do processamento.
+
+### Exemplos:
+
+* Uma mensagem na tela.
+* Um arquivo gerado.
+* Um resultado matemático.
+* Um relatório.
+* Uma imagem.
+* Um som.
+
+### Exemplo:
+
+```text
+Resultado = 30
+```
+
+## Exemplo completo
+
+### Entrada:
+
+```text
+10 e 20
+```
+
+### Processamento:
+
+```text
+10 + 20
+```
+
+### Saída:
+
+```text
+30
+```
+
+Esse modelo aparece em praticamente tudo na informática.
+
+# Base Decimal
+
+A base decimal é o sistema numérico que nós, humanos, usamos no dia a dia.
+
+Ela usa 10 símbolos:
+
+```text
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+```
+
+Por isso é chamada de base 10.
+
+Quando contamos normalmente, usamos a base decimal:
+
+```text
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12...
+```
+
+Na base decimal, cada posição do número tem um valor baseado em potências de 10.
+
+### Exemplo:
+
+```text
+235
+```
+
+Pode ser entendido assim:
+
+```text
+2 centenas + 3 dezenas + 5 unidades
+```
+
+Ou seja:
+
+```text
+2 × 100 = 200
+3 × 10  = 30
+5 × 1   = 5
+```
+
+Resultado:
+
+```text
+200 + 30 + 5 = 235
+```
+
+# Sistema Binário
+
+O computador não trabalha diretamente como nós, usando a base decimal.
+
+O computador trabalha com o sistema binário, que usa apenas dois símbolos:
+
+```text
+0 e 1
+```
+
+Esses valores são chamados de bits.
+
+## Bit
+
+Bit é a menor unidade de informação do computador.
+
+Um bit pode ter apenas dois valores:
+
+```text
+0 ou 1
+```
+
+Esses valores podem representar estados físicos, como:
+
+* Desligado ou ligado.
+* Falso ou verdadeiro.
+* Sem sinal ou com sinal.
+* Baixa tensão ou alta tensão.
+
+## Byte
+
+Um byte é um conjunto de 8 bits.
+
+```text
+1 byte = 8 bits
+```
+
+### Exemplo:
+
+```text
+01010101
+```
+
+Esse conjunto tem 8 posições, então representa 1 byte.
+
+Bytes são usados para representar dados maiores, como letras, números, imagens, arquivos e comandos.
+# Convertendo Decimal para Binário
+
+Para converter um número decimal para binário, eu divido o número por 2 repetidamente.
+
+A regra é:
+
+1. Dividir o número por 2.
+2. Guardar o resto da divisão.
+3. Continuar dividindo o quociente por 2.
+4. Parar quando o quociente chegar em 0.
+5. Ler os restos de baixo para cima.
+
+O resto sempre será 0 ou 1, porque o sistema binário só trabalha com esses dois valores.
+
+## Exemplo: converter 20 para binário
+
+Vamos converter:
+
+```text
+20
+```
+
+Divisões:
+
+```text
+20 ÷ 2 = 10, resto 0
+10 ÷ 2 = 5,  resto 0
+5 ÷ 2  = 2,  resto 1
+2 ÷ 2  = 1,  resto 0
+1 ÷ 2  = 0,  resto 1
+```
+
+Agora eu pego os restos de baixo para cima:
+
+```text
+1 0 1 0 0
+```
+
+Então:
+
+```text
+20 em decimal = 10100 em binário
+```
+
+## Por que leio de baixo para cima?
+
+Porque os primeiros restos representam as posições de menor valor.
+
+No binário, as posições são organizadas por potências de 2:
+
+```text
+2⁴  2³  2²  2¹  2⁰
+16   8   4   2   1
+```
+
+No número 10100, fica assim:
+
+```text
+1  0  1  0  0
+16 8  4  2  1
+```
+
+Calculando:
+
+```text
+1 × 16 = 16
+0 × 8  = 0
+1 × 4  = 4
+0 × 2  = 0
+0 × 1  = 0
+```
+
+Somando:
+
+```text
+16 + 0 + 4 + 0 + 0 = 20
+```
+
+Por isso:
+
+```text
+10100₂ = 20₁₀
+```
+
+# Convertendo Binário para Decimal
+
+Também existe o processo inverso: transformar um número binário em decimal.
+
+Para isso, eu uso as potências de 2.
+
+## Exemplo: converter 10110 para decimal
+
+Número binário:
+
+```text
+10110
+```
+
+Primeiro, alinho cada dígito com uma potência de 2:
+
+```text
+1    0    1    1    0
+2⁴   2³   2²   2¹   2⁰
+16   8    4    2    1
+```
+
+Agora multiplico cada número binário pelo valor da posição:
+
+```text
+1 × 16 = 16
+0 × 8  = 0
+1 × 4  = 4
+1 × 2  = 2
+0 × 1  = 0
+```
+
+Depois somo tudo:
+
+```text
+16 + 0 + 4 + 2 + 0 = 22
+```
+
+Então:
+
+```text
+10110 em binário = 22 em decimal
+```
+
+## Forma resumida
+
+```text
+10110₂ = 22₁₀
+```
+
+O número pequeno embaixo indica a base:
+
+* ₂ significa base 2, ou seja, binário.
+* ₁₀ significa base 10, ou seja, decimal.
+
+# Ordem das Operações — PEMDAS
+
+Na matemática e na programação, existe uma ordem correta para resolver expressões.
+
+Essa ordem é conhecida como PEMDAS.
+
+* P - Parênteses
+* E - Expoentes
+* M - Multiplicação
+* D - Divisão
+* A - Adição
+* S - Subtração
+
+## O que isso significa?
+
+Significa que eu não resolvo uma expressão simplesmente da esquerda para a direita em qualquer situação.
+
+Existe uma prioridade.
+
+### Exemplo
+
+```text
+2 + 3 × 4
+```
+
+Se eu somar primeiro:
+
+```text
+2 + 3 = 5
+5 × 4 = 20
+```
+
+Mas esse resultado está errado pela ordem das operações.
+
+O correto é resolver a multiplicação primeiro:
+
+```text
+3 × 4 = 12
+2 + 12 = 14
+```
+
+Então:
+
+```text
+2 + 3 × 4 = 14
+```
+
+## Com parênteses
+
+Agora veja:
+
+```text
+(2 + 3) × 4
+```
+
+Aqui os parênteses têm prioridade.
+
+Então:
+
+```text
+2 + 3 = 5
+5 × 4 = 20
+```
+
+Resultado:
+
+```text
+(2 + 3) × 4 = 20
+```
+
+Os parênteses mudam a ordem da conta.
+
+# Relação entre Matemática e Programação
+
+Programação usa muita lógica matemática.
+
+Mesmo quando eu não estou fazendo contas grandes, o computador está sempre comparando, calculando e verificando condições.
+
+## Exemplos
+
+```text
+Se idade >= 18, a pessoa é maior de idade.
+```
+
+```text
+Se senha == senha_cadastrada, o usuário pode entrar.
+```
+
+```text
+Se nota >= 6, o aluno foi aprovado.
+```
+
+Essas decisões dependem de lógica, comparação e operações.
+
+# Algoritmo como Receita de Bolo
+
+A comparação do algoritmo com uma receita de bolo é muito boa.
+
+Uma receita tem:
+
+* Ingredientes.
+* Ordem dos passos.
+* Quantidades.
+* Tempo de preparo.
+* Resultado final.
+
+Um algoritmo também funciona assim.
+
+# Exemplo com receita
+
+## Entrada
+
+Farinha, ovos, leite, açúcar e fermento.
+
+## Processamento
+
+Misturar os ingredientes, colocar na forma e levar ao forno.
+
+## Saída
+
+Bolo pronto.
+
+## Na programação
+
+### Entrada
+
+Dois números.
+
+### Processamento
+
+Somar os dois números.
+
+### Saída
+
+Resultado da soma.
+
+A lógica é a mesma.
+
+# Conceito Fundamental
+
+O conceito mais importante desta aula é entender que o computador trabalha com instruções claras e dados representados em binário.
+
+Nós usamos a base decimal no dia a dia, mas o computador entende sinais elétricos que são representados como 0 e 1.
+
+A programação serve para criar algoritmos, ou seja, sequências de passos que transformam uma entrada em uma saída por meio de processamento.
+
+# Em resumo
+
+Vi que a computação evoluiu desde ferramentas antigas, como o ábaco, até computadores eletrônicos como o ENIAC.
+
+Também aprendi que o computador trabalha com sistema binário, usando apenas 0 e 1.
+
+Entendi que um bit é a menor unidade de informação e que um byte é formado por 8 bits.
+
+Além disso, aprendi a converter números entre decimal e binário, usando divisões por 2 ou potências de 2.
+
+Por fim, vi que algoritmos são como receitas: uma sequência organizada de passos para resolver um problema.
+
+# Resumo Relâmpago
+
+* Lógica de programação é organizar o pensamento para resolver problemas.
+* Algoritmo é uma sequência de passos, como uma receita de bolo.
+* Todo sistema segue a lógica: entrada, processamento e saída.
+* O ábaco foi uma das primeiras ferramentas usadas para cálculos.
+* George Boole criou a base da lógica booleana, ligada ao verdadeiro e falso.
+* O computador entende informações usando o sistema binário.
+* Binário usa apenas dois valores: 0 e 1.
+* Um bit é a menor unidade de informação do computador.
+* Um byte é formado por 8 bits.
+* Para converter binário em decimal, uso potências de 2 e somo os valores ativos.
+
+---
+
+# Programas, Linguagens, Variáveis e Algoritmos
+
+## Ideia Principal
+
+Entendendo melhor o que é um programa de computador, quais são os tipos de linguagem de programação, como funcionam variáveis, constantes, operadores e como criar meus primeiros algoritmos.
+
+A ideia principal é: um programa é feito por instruções organizadas, escritas em uma linguagem que permite ao computador receber dados, processar informações e gerar uma saída.
+
+Antes de escrever códigos mais complexos, preciso entender a base: como declarar variáveis, como usar operadores, como pensar em sequência lógica e como testar um algoritmo.
+
+# Programa de Computador
+
+Um programa de computador é um conjunto de instruções criadas para fazer o computador executar alguma tarefa.
+
+Essas instruções precisam estar em uma ordem lógica, porque o computador executa exatamente o que foi pedido.
+
+## Exemplo simples
+
+1. Receber dois números.
+2. Somar esses números.
+3. Mostrar o resultado.
+
+Isso já é a ideia básica de um programa.
+
+Um programa pode ser algo simples, como uma calculadora, ou algo muito complexo, como um sistema bancário, um jogo, um aplicativo ou um sistema operacional.
+
+## Analogia simples
+
+Um programa é como uma lista de ordens para uma pessoa muito obediente, mas sem interpretação própria.
+
+Se eu esquecer uma etapa, a pessoa não vai adivinhar. Com o computador é a mesma coisa.
+
+Por exemplo, se eu disser:
+
+> Faça um bolo.
+
+Isso é muito genérico.
+
+Mas se eu disser:
+
+1. Pegue os ingredientes.
+2. Misture os ingredientes.
+3. Coloque na forma.
+4. Leve ao forno.
+5. Espere assar.
+6. Retire do forno.
+
+Agora existe uma sequência lógica.
+
+Na programação, essa sequência lógica é essencial.
+
+# Tipos de Linguagem de Programação
+
+As linguagens de programação podem ser classificadas de várias formas, mas uma classificação importante é:
+
+* Linguagem de baixo nível.
+* Linguagem de alto nível.
+
+Essa classificação tem relação com o quanto a linguagem está próxima da máquina ou próxima do ser humano.
+
+# Linguagem de Baixo Nível
+
+A linguagem de baixo nível é uma linguagem mais próxima da máquina.
+
+Ela conversa mais diretamente com o hardware do computador, ou seja, com processador, memória e registradores.
+
+Um exemplo clássico é a linguagem Assembly.
+
+## Características da linguagem de baixo nível
+
+As linguagens de baixo nível são:
+
+* Mais próximas do funcionamento interno da máquina.
+* Mais difíceis de ler para o ser humano.
+* Mais rápidas em alguns casos.
+* Mais dependentes do tipo de processador e arquitetura.
+* Usadas quando se precisa de muito controle sobre o hardware.
+
+## Assembly
+
+Assembly é uma linguagem de baixo nível.
+
+Ela usa comandos mais próximos das instruções que o processador entende.
+
+### Exemplo simplificado
+
+```assembly
+MOV AX, 5
+ADD AX, 3
+```
+
+### Explicando de forma simples
+
+* MOV AX, 5: coloca o valor 5 em um registrador chamado AX.
+* ADD AX, 3: soma 3 ao valor que está em AX.
+
+Esse tipo de linguagem exige que o programador entenda mais sobre como o processador trabalha internamente.
+
+## Vantagem da linguagem de baixo nível
+
+A principal vantagem é o controle.
+
+Com ela, é possível controlar melhor os recursos da máquina.
+
+Ela pode ser usada em:
+
+* Sistemas embarcados.
+* Drivers.
+* Firmware.
+* Sistemas que precisam de alto desempenho.
+* Programas muito próximos do hardware.
+
+## Desvantagem da linguagem de baixo nível
+
+A principal desvantagem é a dificuldade.
+
+O código costuma ser mais complexo, menos legível e menos portátil.
+
+Portabilidade significa a capacidade de um programa funcionar em diferentes máquinas ou sistemas com poucas alterações.
+
+# Linguagem de Alto Nível
+
+A linguagem de alto nível é uma linguagem mais próxima do ser humano.
+
+Ela possui uma sintaxe mais organizada, mais legível e mais fácil de entender.
+
+## Exemplos de linguagens de alto nível
+
+* Python
+* Java
+* JavaScript
+* C#
+* PHP
+* VisualG
+* C
+* C++
+
+## Características da linguagem de alto nível
+
+As linguagens de alto nível são:
+
+* Mais fáceis de ler.
+* Mais fáceis de escrever.
+* Mais próximas da linguagem humana.
+* Mais portáveis.
+* Mais usadas no desenvolvimento de sistemas, sites, aplicativos e programas.
+* Dependem de compiladores ou interpretadores para serem executadas.
+
+# Sintaxe
+
+Sintaxe é o conjunto de regras de escrita de uma linguagem.
+
+Cada linguagem tem sua forma correta de escrever comandos.
+
+## Exemplo em VisualG
+
+```text
+escreval("Digite seu nome: ")
+leia(nome)
+```
+
+Esse código tem uma estrutura específica. Se eu escrever fora do padrão da linguagem, o programa pode dar erro.
+
+# Compilador
+
+Um compilador é um programa que traduz o código escrito pelo programador para uma linguagem que o computador consegue executar.
+
+O computador não entende diretamente linguagens como C, Java ou VisualG.
+
+Então o compilador faz a tradução.
+
+A ideia é:
+
+```text
+Código escrito pelo programador → Compilador → Código entendido pela máquina
+```
+# Interpretador
+
+Um interpretador também traduz o código, mas geralmente faz isso linha por linha durante a execução.
+
+Linguagens como Python e JavaScript costumam usar interpretação ou modelos mistos, dependendo do ambiente.
+
+# Vantagens da linguagem de alto nível
+
+As principais vantagens são:
+
+* Código mais fácil de entender.
+* Maior produtividade.
+* Maior portabilidade.
+* Mais facilidade para manutenção.
+* Mais próxima da lógica humana.
+
+# Desvantagens da linguagem de alto nível
+
+As linguagens de alto nível podem:
+
+* Ocupar mais memória.
+* Gerar rotinas mais genéricas.
+* Ser mais complexas internamente.
+* Depender de compiladores, interpretadores ou ambientes de execução.
+
+Mesmo assim, elas são muito usadas porque facilitam bastante o desenvolvimento.
+
+# Variáveis e Constantes
+
+Na programação, eu preciso guardar informações na memória do computador.
+
+Para isso, uso variáveis e constantes.
+
+## Variável
+
+Uma variável é um espaço reservado na memória do computador para armazenar um dado.
+
+Esse dado pode ser:
+
+* Um número.
+* Um texto.
+* Um caractere.
+* Um valor verdadeiro ou falso.
+* Um número decimal.
+
+A variável recebe esse nome porque o valor dela pode mudar durante a execução do programa.
+
+## Analogia da caixa
+
+Uma variável é como uma caixa.
+
+Essa caixa tem:
+
+* Nome
+* Tipo
+* Conteúdo
+
+### Exemplo
+
+```text
+nome: caractere
+idade: inteiro
+```
+
+Aqui eu tenho duas "caixas":
+
+* A caixa nome, que guarda texto.
+* A caixa idade, que guarda número inteiro.
+
+## Exemplo prático
+
+```text
+idade: inteiro
+```
+
+Isso significa que eu criei uma variável chamada idade, e ela vai guardar um número inteiro.
+
+Depois, posso colocar um valor nela:
+
+```text
+idade <- 18
+```
+
+Isso significa que a variável idade recebeu o valor 18.
+
+## Constante
+
+Uma constante também guarda um valor na memória, mas esse valor não deve mudar durante a execução do programa.
+
+### Exemplo
+
+```text
+PI = 3.14159
+```
+
+O valor de PI normalmente não muda.
+
+A diferença principal é:
+
+* Variável: pode mudar.
+* Constante: permanece fixa.
+
+# Tipos de Dados
+
+Os tipos de dados indicam qual tipo de informação uma variável pode armazenar.
+
+Isso é importante porque o computador precisa saber como tratar aquele valor.
+
+Um número inteiro, por exemplo, não é tratado da mesma forma que um texto.
+
+## Char
+
+O tipo char representa um único caractere.
+
+### Exemplos
+
+```text
+'A'
+'B'
+'7'
+'@'
+```
+
+Ele serve para guardar apenas um símbolo.
+
+### Exemplo
+
+```text
+letra = 'A'
+```
+
+## Int / Inteiro
+
+O tipo int, ou inteiro, representa números inteiros.
+
+Ou seja, números sem casas decimais.
+
+### Exemplos
+
+```text
+1
+25
+100
+-8
+0
+```
+
+No VisualG, normalmente usamos:
+
+```text
+idade: inteiro
+```
+
+## Float / Real
+
+O tipo float representa números com casas decimais.
+
+### Exemplos
+
+```text
+7.5
+10.25
+3.14
+```
+
+No VisualG, o tipo usado é geralmente:
+
+```text
+real
+```
+
+### Exemplo
+
+```text
+media: real
+```
+
+Esse tipo é usado para notas, médias, medidas, preços e valores quebrados.
+# Double
+
+O tipo double também representa números com casas decimais, mas costuma ter mais precisão do que o float.
+
+Ele é usado quando preciso guardar números decimais com mais detalhes.
+
+## Exemplo
+
+```text
+3.1415926535
+```
+
+# String / Caractere
+
+Uma string representa um texto, ou seja, uma sequência de caracteres.
+
+## Exemplos
+
+```text
+"Bruss"
+"Digite seu nome"
+"Técnico em Informática"
+```
+
+No VisualG, usamos:
+
+```text
+nome: caractere
+```
+
+Mesmo que o nome do tipo seja caractere, ele pode guardar textos.
+
+# Boolean / Lógico
+
+O tipo boolean, ou lógico, representa apenas dois valores:
+
+* verdadeiro
+* falso
+
+Ele é muito usado em testes lógicos.
+
+## Exemplo
+
+```text
+senhaCorreta = verdadeiro
+```
+
+Na programação, isso é muito importante para decisões.
+
+## Exemplo
+
+```text
+Se a senha estiver correta, entra no sistema.
+Senão, mostra erro.
+```
+
+# Nomes de Variáveis
+
+Ao criar variáveis, preciso seguir algumas regras.
+
+Essas regras existem para evitar erros e deixar o código mais organizado.
+
+# Regras para nomear variáveis
+
+* O nome da variável deve iniciar com uma letra.
+* Pode conter números, mas não pode começar com número.
+* O caractere _ pode ser usado no nome.
+* Letras maiúsculas e minúsculas são diferentes.
+* Palavras reservadas não podem ser usadas.
+* O ideal é escolher nomes que tenham significado.
+# Exemplo correto
+
+```text
+idade
+nome
+valor1
+valor2
+media_final
+resultado
+```
+
+Esses nomes são bons porque indicam o que a variável guarda.
+
+# Exemplo incorreto
+
+```text
+1valor
+nome completo
+var
+inicio
+fim
+```
+
+## Explicando
+
+- 1valor: começa com número.
+- nome completo: tem espaço.
+- var, inicio e fim: podem ser palavras reservadas dependendo da linguagem.
+
+# Maiúsculas e minúsculas
+
+Em muitas linguagens, letras maiúsculas e minúsculas são diferentes.
+
+## Exemplo
+
+```text
+idade
+Idade
+IDADE
+```
+
+Esses três nomes podem ser interpretados como variáveis diferentes.
+
+Por isso, é importante manter um padrão.
+
+# Nomes com significado
+
+É melhor usar:
+
+```text
+media
+idade
+resultado
+nomeAluno
+```
+
+Do que usar:
+
+```text
+x
+y
+z
+a
+b
+```
+
+Nomes claros facilitam a leitura e a manutenção do código.
+
+# Operadores Aritméticos
+
+Os operadores aritméticos são usados para fazer cálculos.
+
+## Principais operadores
+
+| Operador | Significado | Exemplo |
+|-----------|------------|----------|
+| + | Soma | 5 + 2 |
+| - | Subtração | 5 - 2 |
+| * | Multiplicação | 5 * 2 |
+| / | Divisão | 5 / 2 |
+| % ou mod | Resto da divisão | 5 % 2 |
+
+# Soma
+
+```text
+5 + 2 = 7
+```
+
+Usada para adicionar valores.
+
+# Subtração
+
+```text
+5 - 2 = 3
+```
+
+Usada para tirar um valor de outro.
+
+# Multiplicação
+
+```text
+5 * 2 = 10
+```
+
+Na programação, normalmente usamos `*` para multiplicar.
+
+# Divisão
+
+```text
+10 / 2 = 5
+```
+
+Em algumas linguagens ou pseudocódigos, também pode aparecer como `div`.
+
+# Resto da divisão
+
+O operador `%` ou `mod` retorna o resto de uma divisão.
+
+## Exemplo
+
+```text
+5 % 2 = 1
+```
+
+Porque:
+
+```text
+5 dividido por 2 = 2
+Resto = 1
+```
+
+Esse operador é muito usado para verificar se um número é par ou ímpar.
+
+## Exemplo
+
+```text
+Se numero % 2 = 0, o número é par.
+Se numero % 2 = 1, o número é ímpar.
+```
+# Operadores de Atribuição
+
+Os operadores de atribuição são usados para colocar ou atualizar valores dentro de variáveis.
+
+# Igual =
+
+Em muitas linguagens, o sinal `=` é usado para atribuir valor.
+
+## Exemplo
+
+```text
+idade = 18
+```
+
+Significa:
+
+A variável `idade` recebe o valor 18.
+
+No VisualG, a atribuição geralmente é feita com:
+
+```text
+idade <- 18
+```
+
+# Incremento ++
+
+O operador `++` aumenta o valor de uma variável em 1.
+
+## Exemplo
+
+```text
+contador++
+```
+
+É o mesmo que:
+
+```text
+contador = contador + 1
+```
+
+# Decremento --
+
+O operador `--` diminui o valor de uma variável em 1.
+
+## Exemplo
+
+```text
+contador--
+```
+
+É o mesmo que:
+
+```text
+contador = contador - 1
+```
+
+# Incremento de valor +=
+
+O operador `+=` soma um valor à variável.
+
+## Exemplo
+
+```text
+total += 10
+```
+
+É o mesmo que:
+
+```text
+total = total + 10
+```
+
+# Decremento de valor -=
+
+O operador `-=` subtrai um valor da variável.
+
+## Exemplo
+
+```text
+total -= 5
+```
+
+É o mesmo que:
+
+```text
+total = total - 5
+```
+# Operadores de Comparação
+
+Os operadores de comparação são usados para comparar valores.
+
+O resultado de uma comparação sempre será um teste lógico:
+
+- verdadeiro
+- falso
+
+## Principais operadores de comparação
+
+| Operador | Significado | Exemplo |
+|-----------|------------|----------|
+| == | Igualdade | idade == 18 |
+| != | Diferença | senha != correta |
+| > | Maior que | idade > 18 |
+| < | Menor que | idade < 18 |
+| >= | Maior ou igual | idade >= 18 |
+| <= | Menor ou igual | idade <= 18 |
+
+# Igualdade ==
+
+O operador `==` verifica se dois valores são iguais.
+
+## Exemplo
+
+```text
+idade == 18
+```
+
+Se a idade for 18, o resultado será verdadeiro. Se não for, será falso.
+
+# Diferença !=
+
+O operador `!=` verifica se dois valores são diferentes.
+
+## Exemplo
+
+```text
+senha != senhaCorreta
+```
+
+Se a senha digitada for diferente da senha correta, o resultado será verdadeiro.
+
+# Maior que >
+
+```text
+idade > 18
+```
+
+Verifica se a idade é maior que 18.
+
+# Menor que <
+
+```text
+idade < 18
+```
+
+Verifica se a idade é menor que 18.
+
+# Maior ou igual >=
+
+```text
+idade >= 18
+```
+
+Verifica se a idade é maior ou igual a 18.
+
+# Menor ou igual <=
+
+```text
+idade <= 18
+```
+
+Verifica se a idade é menor ou igual a 18.
+
+# Operadores Lógicos
+
+Os operadores lógicos servem para combinar testes lógicos.
+
+Eles trabalham com valores como:
+
+- verdadeiro
+- falso
+
+Os principais operadores são:
+
+- E
+- OU
+- NÃO
+
+# Operador E
+
+O operador **E** exige que todas as condições sejam verdadeiras.
+
+## Exemplo
+
+```text
+idade >= 18 E possuiDocumento = verdadeiro
+```
+
+Nesse caso, a pessoa só passa se:
+
+- Tiver 18 anos ou mais.
+- Possuir documento.
+
+Se uma das condições for falsa, o resultado geral será falso.
+# Operador OU
+
+O operador **OU** exige que pelo menos uma condição seja verdadeira.
+
+## Exemplo
+
+```text
+pagamento = dinheiro OU pagamento = cartão
+```
+
+Se uma das opções for verdadeira, o teste passa.
+
+# Operador NÃO
+
+O operador **NÃO** inverte o resultado lógico.
+
+## Exemplo
+
+```text
+NÃO aprovado
+```
+
+Se aprovado for verdadeiro, vira falso. Se aprovado for falso, vira verdadeiro.
+
+# Teste Lógico
+
+Um teste lógico é uma verificação que retorna apenas dois resultados:
+
+- verdadeiro
+- falso
+
+## Exemplo
+
+```text
+10 > 5
+```
+
+Resultado:
+
+```text
+verdadeiro
+```
+
+## Outro exemplo
+
+```text
+3 == 8
+```
+
+Resultado:
+
+```text
+falso
+```
+
+Na programação, esses testes são muito usados para decisões.
+
+## Exemplo
+
+```text
+Se a nota for maior ou igual a 6, o aluno está aprovado.
+Caso contrário, está reprovado.
+```
+
+# Algoritmo
+
+Um algoritmo é uma sequência de passos para resolver um problema.
+
+Ele precisa ser:
+
+- Claro.
+- Organizado.
+- Finito.
+- Objetivo.
+- Escrito em ordem lógica.
+
+A função do algoritmo é resolver um problema.
+
+# Importância dos verbos de ação
+
+Ao escrever um algoritmo, é comum cada etapa começar com um verbo de ação.
+
+## Exemplos
+
+- Pegar
+- Posicionar
+- Subir
+- Tirar
+- Colocar
+- Somar
+- Exibir
+- Ler
+- Guardar
+
+Isso deixa o passo mais direto e facilita entender o que deve ser feito.
+Primeiro exemplo de algoritmo — Trocar a lâmpada
+Algoritmo "Trocar a Lâmpada"
+
+Início
+
+1. Pegar uma escada
+2. Posicionar a escada
+3. Subir na escada
+4. Tirar a lâmpada velha
+5. Colocar a lâmpada nova
+6. Descer da escada
+7. Acender a lâmpada nova
+8. Guardar a escada
+
+Fim
+Explicando o algoritmo
+Esse é um algoritmo simples, feito em linguagem natural.
+
+O problema é:
+
+Trocar uma lâmpada.
+A solução foi dividida em passos.
+
+Passo 1 — Pegar uma escada
+
+```text
+1. Pegar uma escada
+```
+Antes de trocar a lâmpada, preciso alcançar o local onde ela está.
+
+A escada é necessária porque a lâmpada geralmente fica em um ponto alto.
+
+Passo 2 — Posicionar a escada
+
+```text
+2. Posicionar a escada
+```
+Não basta pegar a escada. Ela precisa estar bem posicionada para evitar queda e permitir acesso à lâmpada.
+
+Passo 3 — Subir na escada
+
+```text
+3. Subir na escada
+```
+Agora que a escada está posicionada, posso subir para alcançar a lâmpada.
+
+Passo 4 — Tirar a lâmpada velha
+
+```text
+4. Tirar a lâmpada velha
+```
+A lâmpada antiga precisa ser removida para abrir espaço para a nova.
+
+Passo 5 — Colocar a lâmpada nova
+
+```text
+5. Colocar a lâmpada nova
+```
+Depois de retirar a lâmpada velha, coloco a nova no lugar.
+
+Passo 6 — Descer da escada
+
+```text
+6. Descer da escada
+```
+
+Depois de instalar a lâmpada, preciso descer com segurança.
+
+Passo 7 — Acender a lâmpada nova
+
+```text
+7. Acender a lâmpada nova
+```
+
+Esse passo serve para testar se a troca funcionou.
+
+Passo 8 — Guardar a escada
+
+```text
+8. Guardar a escada
+```
+
+Depois que o problema foi resolvido, guardo o objeto usado.
+
+Observação importante
+
+Esse exemplo mostra que um algoritmo não precisa começar com código.
+
+Antes de programar, posso escrever a solução em linguagem natural.
+
+Isso ajuda a organizar o pensamento.
+
