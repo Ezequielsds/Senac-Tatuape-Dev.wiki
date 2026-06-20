@@ -1046,7 +1046,7 @@ Uma string representa um texto, ou seja, uma sequência de caracteres.
 ## Exemplos
 
 ```text
-"Bruss"
+"Ezequiel"
 "Digite seu nome"
 "Técnico em Informática"
 ```
@@ -1618,3 +1618,456 @@ Antes de programar, posso escrever a solução em linguagem natural.
 
 Isso ajuda a organizar o pensamento.
 
+# Boas práticas para criar algoritmos
+
+Quando eu for criar um algoritmo, é melhor fazer ele de forma curta e objetiva.
+
+Um algoritmo muito grande e confuso fica mais difícil de testar, corrigir e melhorar.
+
+O ideal é:
+
+- Resolver uma parte do problema por vez.
+- Usar passos claros.
+- Evitar passos ambíguos.
+- Testar se a solução realmente funciona.
+- Melhorar o algoritmo se necessário.
+
+# Algoritmo para cálculo — Somar dois valores
+
+## Algoritmo "Somar dois valores"
+
+```text
+Início
+
+1. Criar a variável valor1
+2. Criar a variável valor2
+3. Criar a variável resultado
+4. Inserir o primeiro valor
+5. Inserir o segundo valor
+6. Somar os valores das variáveis
+7. Armazenar o valor da soma na variável resultado
+8. Exibir o resultado
+
+Fim
+```
+
+# Explicando o algoritmo
+
+Esse algoritmo resolve o problema de somar dois números.
+
+## Passo 1 — Criar a variável valor1
+
+```text
+1. Criar a variável valor1
+```
+
+Essa variável vai guardar o primeiro número digitado.
+
+## Passo 2 — Criar a variável valor2
+
+```text
+2. Criar a variável valor2
+```
+
+Essa variável vai guardar o segundo número digitado.
+
+## Passo 3 — Criar a variável resultado
+
+```text
+3. Criar a variável resultado
+```
+
+Essa variável vai guardar o resultado da soma.
+
+## Passo 4 — Inserir o primeiro valor
+
+```text
+4. Inserir o primeiro valor
+```
+
+Aqui o usuário informa o primeiro número.
+
+## Passo 5 — Inserir o segundo valor
+
+```text
+5. Inserir o segundo valor
+```
+
+Aqui o usuário informa o segundo número.
+
+## Passo 6 — Somar os valores das variáveis
+
+```text
+6. Somar os valores das variáveis
+```
+
+O algoritmo pega o valor de `valor1` e soma com `valor2`.
+
+## Passo 7 — Armazenar o resultado
+
+```text
+7. Armazenar o valor da soma na variável resultado
+```
+
+O resultado da soma precisa ser guardado em algum lugar.
+
+Por isso, uso a variável `resultado`.
+
+## Passo 8 — Exibir o resultado
+
+```text
+8. Exibir o resultado
+```
+
+Depois do processamento, o resultado precisa aparecer para o usuário.
+
+# Teste de Mesa
+
+O teste de mesa é uma forma de testar manualmente um algoritmo.
+
+Nele, eu simulo o funcionamento do algoritmo passo a passo, como se fosse o computador.
+
+Isso ajuda a descobrir se a lógica está correta.
+
+## Exemplo de teste de mesa
+
+### Algoritmo
+
+```text
+valor1 = 10
+valor2 = 5
+resultado = valor1 + valor2
+```
+
+### Teste
+
+| Variável | Valor |
+|-----------|--------|
+| valor1 | 10 |
+| valor2 | 5 |
+| resultado | 15 |
+
+### Resultado final
+
+```text
+15
+```
+
+O teste de mesa é útil porque permite encontrar erros antes mesmo de usar um programa.
+
+# VisualG
+
+O VisualG é um software usado para escrever e testar algoritmos em Portugol.
+
+Ele é muito usado no começo dos estudos de programação porque permite praticar lógica sem precisar aprender logo de cara uma linguagem mais complexa.
+
+Com ele, posso criar variáveis, ler dados, fazer cálculos e mostrar resultados.
+
+# Algoritmo — Somar 3 valores e dividir por 2
+
+## Algoritmo "Somar 3 valores e dividir por 2"
+
+```text
+Início
+
+1. Criar a variável valor1
+2. Criar a variável valor2
+3. Criar a variável valor3
+4. Criar a variável resultado
+5. Inserir o primeiro valor
+6. Inserir o segundo valor
+7. Inserir o terceiro valor
+8. Somar os valores das variáveis
+9. Dividir o valor da soma por 2
+10. Armazenar o valor na variável resultado
+11. Exibir o resultado
+
+Fim
+```
+
+# Explicando esse algoritmo
+
+Esse algoritmo recebe três valores, soma todos eles e divide o resultado por 2.
+
+## Exemplo
+
+```text
+valor1 = 10
+valor2 = 20
+valor3 = 30
+```
+
+### Soma
+
+```text
+10 + 20 + 30 = 60
+```
+
+### Divisão por 2
+
+```text
+60 / 2 = 30
+```
+
+### Resultado
+
+```text
+30
+```
+
+## Observação importante
+
+Esse algoritmo não calcula a média de três valores, porque para calcular a média de três valores seria necessário dividir por 3.
+
+Neste caso, como a divisão é por 2, o algoritmo está apenas somando três valores e dividindo a soma por 2.
+
+# Primeiro exemplo no VisualG — Leitor de nome e idade
+
+Agora, no VisualG, foi criado um algoritmo para ler o nome e a idade do usuário.
+
+## Código completo
+
+```portugol
+algoritmo "Leitor de nome e idade"
+
+var
+   nome: caractere
+   idade: inteiro
+
+inicio
+   escreval("Digite o seu nome: ")
+   leia(nome)
+
+   escreval("Digite a sua idade: ")
+   leia(idade)
+
+   escreval("O nome digitado é ", nome, " e sua idade é ", idade)
+
+fimalgoritmo
+```
+
+**Explicando linha por linha**
+
+```text
+algoritmo "Leitor de nome e idade"
+```
+
+Essa linha define o nome do algoritmo.
+
+O nome serve para identificar o programa.
+
+```text
+var
+```
+
+Essa parte indica o início da área de declaração de variáveis.
+
+É aqui que eu digo quais variáveis o programa vai usar.
+
+
+```text
+nome: caractere
+```
+
+Aqui crio uma variável chamada `nome`.
+
+Ela é do tipo `caractere,` porque vai guardar texto.
+
+
+```text
+idade: inteiro
+```
+
+
+Aqui crio uma variável chamada `idade`.
+
+Ela é do tipo `inteiro,` porque vai guardar um número inteiro.
+
+```text
+inicio
+```
+
+Essa linha indica onde começa a execução do algoritmo.
+
+A partir daqui, o programa começa a seguir os comandos.
+
+```text
+escreval("Digite o seu nome: ")
+```
+
+O comando `escreval` mostra uma mensagem na tela.
+
+Nesse caso, ele pede para o usuário digitar o nome.
+
+```text
+leia(nome)
+```
+
+O comando `leia` recebe uma informação digitada pelo usuário.
+
+Aqui, o valor digitado será armazenado dentro da variável `nome`.
+
+```text
+escreval("Digite a sua idade: ")
+````
+
+Essa linha mostra uma nova mensagem, pedindo a idade do usuário.
+
+
+```text
+leia(idade)
+```
+
+Aqui o programa lê a idade digitada e guarda esse valor na variável `idade`.
+
+```text
+escreval("O nome digitado é ", nome, " e sua idade é ", idade)
+```
+
+Essa linha exibe uma frase com os valores armazenados nas variáveis.
+
+Ela junta texto fixo com valores das variáveis.
+
+Isso é chamado de concatenação.
+
+```text
+fimalgoritmo
+```
+
+Essa linha indica o fim do algoritmo.
+
+# Como executar
+
+Para executar no VisualG, posso pressionar:
+
+```text
+F9
+```
+
+Se o código estiver correto, o programa será executado e pedirá o nome e a idade.
+
+# Concatenação
+
+Concatenar significa juntar informações.
+
+Na programação, normalmente significa juntar textos com variáveis.
+
+## Exemplo
+
+```portugol
+escreval("Olá, ", nome)
+```
+
+Se a variável `nome` tiver o valor `Ezequiel`, a saída será:
+
+```text
+Olá, Ezequiel
+```
+
+A concatenação é muito usada para montar mensagens personalizadas.
+
+# Segundo exemplo no VisualG — Somar dois valores
+
+**Código completo**
+
+```portugol
+algoritmo "Somar dois valores"
+
+var
+   resultado, valor1, valor2: inteiro
+
+inicio
+  fimalgoritmo
+```
+
+# Explicando linha por linha
+
+## algoritmo "Somar dois valores"
+
+Define o nome do algoritmo.
+
+Nesse caso, o objetivo é somar dois números.
+
+## var
+
+Indica a área onde as variáveis serão declaradas.
+
+## resultado, valor1, valor2: inteiro
+
+Aqui são criadas três variáveis do tipo inteiro:
+
+- valor1: guarda o primeiro número.
+- valor2: guarda o segundo número.
+- resultado: guarda o resultado da soma.
+
+Como todas são do mesmo tipo, posso declarar na mesma linha.
+
+## inicio
+
+Indica o começo dos comandos do programa.
+
+## escreval("Digite o primeiro valor")
+
+Mostra uma mensagem pedindo o primeiro valor.
+
+## leia(valor1)
+
+Lê o número digitado pelo usuário e guarda dentro da variável `valor1`.
+
+## escreval("Digite o segundo valor")
+
+Mostra uma mensagem pedindo o segundo valor.
+
+## leia(valor2)
+
+Lê o segundo número digitado e guarda dentro da variável `valor2`.
+
+## resultado <- valor1 + valor2
+
+Essa é a linha do processamento.
+
+O programa soma o valor de `valor1` com o valor de `valor2`.
+
+Depois, armazena o resultado dentro da variável `resultado`.
+
+O símbolo `<-` significa "recebe".
+
+Então posso ler assim:
+
+```text
+resultado recebe valor1 + valor2
+```
+
+## escreval("O resultado da soma dos valores é ", resultado)
+
+Mostra na tela uma mensagem com o resultado da soma.
+
+Aqui acontece concatenação entre o texto e a variável `resultado`.
+
+**fimalgoritmo**
+
+---
+
+Finaliza o algoritmo.
+
+# Exemplo de execução
+
+Se eu digitar:
+
+```text
+valor1 = 10
+valor2 = 20
+```
+
+O processamento será:
+
+```text
+resultado = 10 + 20
+resultado = 30
+```
+
+## Saída
+
+```text
+O resultado da soma dos valores é 30
+```
