@@ -1608,8 +1608,8 @@ Passo 8 — Guardar a escada
 ```
 
 Depois que o problema foi resolvido, guardo o objeto usado.
-
-Observação importante
+---
+**Observação importante**
 
 Esse exemplo mostra que um algoritmo não precisa começar com código.
 
