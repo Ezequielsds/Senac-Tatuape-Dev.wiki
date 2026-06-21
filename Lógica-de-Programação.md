@@ -2096,3 +2096,970 @@ resultado = 30
 ```text
 O resultado da soma dos valores é 30
 ```
+
+# Terceiro exemplo no VisualG — Média de quatro valores
+
+## Código completo
+
+```portugol
+algoritmo "Média de quatro valores"
+
+var
+   media, valor1, valor2, valor3, valor4: real
+
+inicio
+   escreval("Digite o primeiro valor")
+   leia(valor1)
+
+   escreval("Digite o segundo valor")
+   leia(valor2)
+
+   escreval("Digite o terceiro valor")
+   leia(valor3)
+
+   escreval("Digite o quarto valor")
+   leia(valor4)
+
+   media <- (valor1 + valor2 + valor3 + valor4) / 4
+
+   escreval("O resultado da média dos valores é ", media)
+
+fimalgoritmo
+```
+
+# Explicando linha por linha
+
+```text
+algoritmo "Média de quatro valores"
+```
+
+Define o nome do algoritmo.
+
+O objetivo é calcular a média de quatro valores.
+
+```texf
+var
+```
+
+Indica o início da área de declaração das variáveis.
+
+```text
+media, valor1, valor2, valor3, valor4: real
+```
+
+Aqui são criadas cinco variáveis do tipo real.
+
+Uso `real` porque a média pode ter casas decimais.
+
+### Exemplo
+
+```text
+7.5
+8.25
+9.75
+```
+
+As variáveis são:
+
+- `valor1:` guarda o primeiro valor.
+- `valor2:` guarda o segundo valor.
+- `valor3:` guarda o terceiro valor.
+- `valor4:` guarda o quarto valor.
+- `media:` guarda o resultado final da média.
+
+```text
+inicio
+```
+
+Marca o início da execução do algoritmo.
+
+```text
+escreval("Digite o primeiro valor")
+```
+
+Mostra uma mensagem pedindo o primeiro valor.
+
+```text
+leia(valor1)
+```
+
+Lê o primeiro valor digitado e armazena na variável `valor1`.
+
+```text
+escreval("Digite o segundo valor")
+```
+
+Mostra uma mensagem pedindo o segundo valor.
+
+```text
+leia(valor2)
+```
+Lê o segundo valor digitado e armazena na variável `valor2`.
+
+```text
+escreval("Digite o terceiro valor")
+```
+
+Mostra uma mensagem pedindo o terceiro valor.
+
+```text
+leia(valor3)
+```
+
+Lê o terceiro valor digitado e armazena na variável `valor3`.
+
+```text
+escreval("Digite o quarto valor")
+```
+
+Mostra uma mensagem pedindo o quarto valor.
+
+```text
+leia(valor4)
+```
+
+Lê o quarto valor digitado e armazena na variável `valor4`.
+
+```text
+media <- (valor1 + valor2 + valor3 + valor4) / 4
+```
+
+Essa linha calcula a média.
+
+Primeiro, o programa soma os quatro valores:
+
+```text
+valor1 + valor2 + valor3 + valor4
+```
+
+Os parênteses garantem que a soma aconteça antes da divisão.
+
+Depois, o resultado da soma é dividido por 4.
+
+Por fim, o valor calculado é armazenado na variável `media`.
+
+```text
+escreval("O resultado da média dos valores é ", media)
+```
+
+Mostra na tela o resultado da média.
+
+O texto fixo é juntado com o valor da variável `media`.
+
+```text
+fimalgoritmo
+```
+Finaliza o algoritmo.
+
+# Exemplo de execução
+
+Se eu digitar:
+
+```text
+valor1 = 8
+valor2 = 7
+valor3 = 9
+valor4 = 6
+```
+
+A conta será:
+
+```text
+media = (8 + 7 + 9 + 6) / 4
+media = 30 / 4
+media = 7.5
+```
+
+## Saída
+
+```text
+O resultado da média dos valores é 7.5
+```
+
+# Conceito Fundamental
+
+O conceito mais importante desta aula é entender que um programa trabalha com dados armazenados em variáveis.
+
+Esses dados podem ser textos, números inteiros, números reais ou valores lógicos.
+
+Com os operadores, consigo fazer cálculos, comparações e atribuições.
+
+Com algoritmos, consigo organizar os passos para resolver um problema.
+
+No VisualG, começo a transformar esses passos em código, usando comandos como `escreval`, `leia`, variáveis e atribuições.
+
+# Em resumo
+
+Nesta aula, aprendi que um programa de computador é uma sequência de instruções organizadas.
+
+Também entendi a diferença entre linguagens de baixo nível e alto nível.
+
+As linguagens de baixo nível são mais próximas da máquina, enquanto as linguagens de alto nível são mais próximas do ser humano.
+
+Aprendi que variáveis são espaços na memória usados para armazenar dados, e que cada variável deve ter um tipo.
+
+Também estudei operadores aritméticos, de atribuição, comparação e lógica.
+
+Além disso, vi que algoritmos são sequências de passos criadas para resolver problemas.
+
+No VisualG, comecei a escrever algoritmos reais, lendo dados, armazenando em variáveis, processando informações e exibindo resultados.
+
+# Resumo Relâmpago
+
+- Programa de computador é um conjunto de instruções para resolver uma tarefa.
+- Linguagem de baixo nível é mais próxima da máquina, como Assembly.
+- Linguagem de alto nível é mais próxima do ser humano e mais fácil de entender.
+- Variável é um espaço reservado na memória para guardar dados.
+- Uma variável possui nome, tipo e conteúdo.
+- Tipos de dados definem se a variável guarda texto, número ou valor lógico.
+- Operadores aritméticos servem para fazer cálculos.
+- Operadores de comparação retornam verdadeiro ou falso.
+- Algoritmo é uma sequência organizada de passos para resolver um problema.
+- No VisualG, uso `escreval`, `leia`, variáveis e atribuições para criar meus primeiros programas.
+
+# Exercícios Práticos no VisualG
+
+## Ideia Principal
+
+Pratiquei a criação de algoritmos no VisualG utilizando os conceitos fundamentais de programação:
+
+- Entrada de dados (`leia`)
+- Saída de dados (`escreval`)
+- Variáveis
+- Operações matemáticas
+- Atribuição de valores
+- Processamento de dados
+
+O objetivo desses exercícios foi transformar problemas do cotidiano em algoritmos capazes de realizar cálculos automaticamente.
+
+# Calculadora Simples
+
+**Objetivo**
+
+Criar uma calculadora capaz de realizar as quatro operações matemáticas básicas:
+
+- Soma
+- Subtração
+- Multiplicação
+- Divisão
+
+## Código Completo
+
+```portugol
+algoritmo "Calculadora"
+
+var
+
+num1, num2, resSoma, resSub, resMult, resDiv: real
+
+inicio
+
+// Bloco de Entrada de Dados
+
+escreval("Digite o primeiro número")
+leia(num1)
+
+escreval("Digite o segundo número")
+leia(num2)
+
+// Bloco de Processamento de Dados
+
+resSoma <- num1 + num2
+resSub <- num1 - num2
+resMult <- num1 * num2
+resDiv <- num1 / num2
+
+// Bloco de Saída de Dados
+
+escreval("A soma dos dois valores é: ", resSoma)
+escreval("A subtração dos dois valores é: ", resSub)
+escreval("A multiplicação dos dois valores é: ", resMult)
+escreval("A divisão dos dois valores é: ", resDiv)
+
+fimalgoritmo
+```
+
+# Explicação Linha por Linha
+
+## Declaração das Variáveis
+
+```portugol
+num1, num2, resSoma, resSub, resMult, resDiv: real
+```
+
+Cria seis variáveis do tipo `real`.
+
+| Variável | Função |
+|-----------|---------|
+| num1 | Primeiro número digitado |
+| num2 | Segundo número digitado |
+| resSoma | Resultado da soma |
+| resSub | Resultado da subtração |
+| resMult | Resultado da multiplicação |
+| resDiv | Resultado da divisão |
+
+Foi utilizado o tipo `real` porque o usuário pode digitar números com casas decimais.
+
+## Exemplo
+
+```text
+10,5
+7,8
+3,14
+```
+
+# Entrada de Dados
+
+## escreval("Digite o primeiro número")
+
+```portugol
+escreval("Digite o primeiro número")
+leia(num1)
+```
+
+Exibe uma mensagem e aguarda o usuário digitar um valor.
+
+O valor digitado será armazenado dentro da variável `num1`.
+
+## escreval("Digite o segundo número")
+
+```portugol
+escreval("Digite o segundo número")
+leia(num2)
+```
+
+Repete o mesmo processo para a segunda variável.
+
+# Processamento
+
+## resSoma <- num1 + num2
+
+```portugol
+resSoma <- num1 + num2
+```
+
+Soma os dois números.
+
+## resSub <- num1 - num2
+
+```portugol
+resSub <- num1 - num2
+```
+
+Subtrai o segundo número do primeiro.
+
+## resMult <- num1 * num2
+
+```portugol
+resMult <- num1 * num2
+```
+
+Multiplica os dois valores.
+
+## resDiv <- num1 / num2
+
+```portugol
+resDiv <- num1 / num2
+```
+
+Divide o primeiro valor pelo segundo.
+
+# Saída de Dados
+
+## escreval("A soma dos dois valores é: ", resSoma)
+
+```portugol
+escreval("A soma dos dois valores é: ", resSoma)
+```
+
+Mostra o resultado da soma.
+
+## escreval("A subtração dos dois valores é: ", resSub)
+
+```portugol
+escreval("A subtração dos dois valores é: ", resSub)
+```
+
+Mostra o resultado da subtração.
+
+## escreval("A multiplicação dos dois valores é: ", resMult)
+
+```portugol
+escreval("A multiplicação dos dois valores é: ", resMult)
+```
+
+Mostra o resultado da multiplicação.
+
+## escreval("A divisão dos dois valores é: ", resDiv)
+
+```portugol
+escreval("A divisão dos dois valores é: ", resDiv)
+```
+
+Mostra o resultado da divisão.
+
+# Estrutura Utilizada
+
+Este programa já segue a estrutura clássica de qualquer sistema:
+
+```text
+Entrada → Processamento → Saída
+```
+
+Essa é uma das estruturas mais importantes da informática.
+
+# Expressão Numérica
+
+**Objetivo**
+
+Resolver uma expressão matemática utilizando variáveis.
+
+## Código Completo
+
+```portugol
+algoritmo "Expressao Numerica"
+
+var
+
+num1, num2, result: real
+
+inicio
+
+num1 <- 2
+num2 <- 3
+
+// Processamento dos Dados
+
+result <- ((num1 + num2) * (num1 - num2)) / 4
+
+// Saída de Dados
+
+escreval("Cálculo da expressão ((a+b)*(a-b))/4")
+escreval("O resultado da expressão numérica é: ", result)
+
+fimalgoritmo
+```
+
+# O que mudou?
+
+Neste algoritmo não existe entrada de dados.
+
+O usuário não digita nada.
+
+Os valores já são definidos pelo programador.
+
+## num1 <- 2
+
+```portugol
+num1 <- 2
+num2 <- 3
+```
+
+O operador `<-` significa "recebe".
+
+Podemos ler assim:
+
+```text
+num1 recebe 2
+num2 recebe 3
+```
+
+# Resolvendo a Expressão
+
+A expressão é:
+
+```text
+((a+b)*(a-b))/4
+```
+
+Substituindo pelos valores:
+
+```text
+((2+3)*(2-3))/4
+```
+
+Primeiro:
+
+```text
+(5 * -1)/4
+```
+
+Depois:
+
+```text
+-5/4
+```
+
+Resultado:
+
+```text
+-1,25
+```
+
+# Importância do Uso dos Parênteses
+
+Os parênteses controlam a ordem das operações.
+
+Sem eles o resultado poderia ser diferente.
+
+Lembrando da regra:
+
+## PEMDAS
+
+| Letra | Operação |
+|--------|-----------|
+| P | Parênteses |
+| E | Expoentes |
+| M | Multiplicação |
+| D | Divisão |
+| A | Adição |
+| S | Subtração |
+
+# Cálculo da Altura de um Prédio
+
+**Objetivo**
+
+Criar um programa capaz de calcular a altura de um prédio utilizando a sombra como referência.
+
+## Código Informado
+
+```portugol
+algoritmo "Altura do Predio"
+
+var
+
+comprimentoSombra, alturaReferencia, alturaPredio: real
+
+inicio
+
+escreval("Digite o comprimento da sombra do prédio")
+leia(comprimentoSombra)
+
+escreval("Digite a altura de referência")
+leia(alturaReferencia)
+
+alturaPredio <- alturaReferencia * (comprimentoSombra / comprimentoSombra)
+
+escreval("A altura do prédio é: ", alturaPredio)
+
+fimalgoritmo
+```
+
+# Observação Importante
+
+Da forma como está escrito:
+
+```portugol
+comprimentoSombra / comprimentoSombra
+```
+
+o resultado será sempre:
+
+```text
+1
+```
+
+Porque qualquer número dividido por ele mesmo resulta em 1.
+
+## Exemplo
+
+```text
+10 ÷ 10 = 1
+50 ÷ 50 = 1
+100 ÷ 100 = 1
+```
+
+Consequentemente:
+
+```portugol
+alturaPredio <- alturaReferencia * 1
+```
+
+O resultado será sempre igual à altura de referência.
+
+# Como normalmente esse problema é resolvido
+
+Em matemática usamos semelhança de triângulos.
+
+Seriam necessárias informações como:
+
+- Altura de um objeto de referência.
+- Sombra do objeto de referência.
+- Sombra do prédio.
+
+Então:
+
+```text
+Altura do prédio =
+(Altura da referência × Sombra do prédio)
+/ Sombra da referência
+```
+
+Isso gera um resultado proporcional.
+
+# Área de um Quadrado
+
+**Objetivo**
+
+Calcular a área de um quadrado.
+
+## Conceito Matemático
+
+A fórmula da área do quadrado é:
+
+```text
+Área = lado × lado
+```
+
+ou
+
+```text
+Área = lado²
+```
+
+## Código
+
+```portugol
+algoritmo "Area do Quadrado"
+
+var
+
+result, lado: real
+
+inicio
+
+escreval("Cálculo da área do quadrado")
+
+escreval("Digite a medida de um dos lados do quadrado")
+leia(lado)
+
+result <- lado * lado
+
+escreval("A área do quadrado é: ", result, " m²")
+
+fimalgoritmo
+```
+
+## Exemplo
+
+Se:
+
+```text
+lado = 5
+```
+
+Então:
+
+```text
+área = 5 × 5
+área = 25
+```
+
+### Resultado
+
+```text
+25 m²
+```
+
+# Área do Retângulo (Exercício Feito por Mim)
+
+**Objetivo**
+
+Calcular a área de um retângulo.
+
+## Fórmula
+
+```text
+Área = Base × Altura
+```
+
+ou
+
+```text
+Área = lado maior × lado menor
+```
+
+## Código
+
+```portugol
+algoritmo "Area do Retangulo"
+
+var
+
+result, ladoMenor, ladoMaior: real
+
+inicio
+
+escreval("Cálculo da área do retângulo")
+
+escreval("Digite o lado maior do retângulo")
+leia(ladoMaior)
+
+escreval("Digite o lado menor do retângulo")
+leia(ladoMenor)
+
+result <- ladoMaior * ladoMenor
+
+escreval("A área do retângulo é: ", result, " m²")
+
+fimalgoritmo
+```
+
+## Exemplo
+
+Se:
+
+```text
+ladoMaior = 8
+ladoMenor = 4
+```
+
+Então:
+
+```text
+8 × 4 = 32
+```
+
+### Resultado
+
+```text
+32 m²
+```
+
+# Comissão sobre Vendas (Exercício Feito por Mim)
+
+**Objetivo**
+
+Calcular a comissão de um vendedor.
+
+## Comissão Definida
+
+```text
+12%
+```
+
+## Código
+
+```portugol
+algoritmo "Comissao"
+
+var
+
+vendas, comissao, resultado: real
+
+inicio
+
+escreval("========")
+escreval("Magazine das Roupas")
+escreval("========")
+escreval("")
+
+escreval("Digite o total das vendas realizadas pelo vendedor:")
+leia(vendas)
+
+comissao <- 12/100
+
+resultado <- vendas * comissao
+
+escreval("A comissão do vendedor é de R$: ", resultado)
+
+fimalgoritmo
+```
+
+# Explicando o Cálculo
+
+```portugol
+comissao <- 12/100
+```
+
+Transforma:
+
+```text
+12%
+```
+
+em:
+
+```text
+0,12
+```
+
+## Código
+
+```portugol
+algoritmo "Comissao"
+
+var
+
+vendas, comissao, resultado: real
+
+inicio
+
+escreval("========")
+escreval("Magazine das Roupas")
+escreval("========")
+escreval("")
+
+escreval("Digite o total das vendas realizadas pelo vendedor:")
+leia(vendas)
+
+comissao <- 12/100
+
+resultado <- vendas * comissao
+
+escreval("A comissão do vendedor é de R$: ", resultado)
+
+fimalgoritmo
+```
+
+# Explicando o Cálculo
+
+```portugol
+comissao <- 12/100
+```
+
+Transforma:
+
+```text
+12%
+```
+
+em:
+
+```text
+0,12
+```
+
+Se o vendedor vendeu:
+
+```text
+R$ 5.000
+```
+
+Então:
+
+```text
+5000 × 0,12
+```
+
+### Resultado
+
+```text
+R$ 600
+```
+
+# Desconto para Cliente (Exercício Feito por Mim)
+
+**Objetivo**
+
+Aplicar desconto de 15% em uma compra.
+
+## Código
+
+```portugol
+algoritmo "Desconto Cliente"
+
+var
+
+valCompra, valFinal, desconto: real
+cliente: caractere
+
+inicio
+
+escreval("Escreva o valor da compra")
+leia(valCompra)
+
+escreval("Digite o nome do cliente")
+leia(cliente)
+
+desconto <- valCompra * 15/100
+
+valFinal <- valCompra - desconto
+
+escreval("O cliente é: ", cliente)
+escreval("O valor da compra é: ", valCompra)
+escreval("O valor a ser descontado é: ", desconto)
+escreval("O valor final é: ", valFinal)
+
+fimalgoritmo
+```
+
+# Como o cálculo funciona
+
+## Primeiro
+
+Calcula o desconto:
+
+```portugol
+desconto <- valCompra * 15/100
+```
+
+## Depois
+
+Subtrai o desconto:
+
+```portugol
+valFinal <- valCompra - desconto
+```
+
+# Exemplo
+
+### Compra
+
+```text
+R$ 1.000
+```
+
+### Desconto
+
+```text
+15% de 1000 = 150
+```
+
+### Valor final
+
+```text
+1000 - 150 = 850
+```
+
+### Resultado
+
+```text
+Valor final = R$ 850
+```
+
+# Conceito Fundamental
+
+Todos os exercícios desta aula seguem a mesma lógica:
+
+1. Criar variáveis
+2. Receber dados
+3. Processar informações
+4. Exibir resultados
+
+Essa estrutura é a base da programação.
+
+Independentemente da linguagem utilizada futuramente (Python, Java, C#, PHP ou JavaScript), o raciocínio continuará sendo exatamente o mesmo.
+
+# Em Resumo
+
+Nesta aula pratiquei a criação de algoritmos no VisualG utilizando operações matemáticas, variáveis, entrada e saída de dados.
+
+Desenvolvi uma calculadora simples, resolvi uma expressão numérica, calculei áreas geométricas, comissão de vendas e desconto para clientes.
+
+Também observei que um algoritmo precisa ser analisado cuidadosamente para verificar se a fórmula utilizada realmente resolve o problema proposto.
+
+Além disso, comecei a criar algoritmos próprios, exercitando o raciocínio lógico e a capacidade de transformar problemas do mundo real em soluções computacionais.
+
+# Resumo Relâmpago
+
+- Todo programa segue a lógica Entrada → Processamento → Saída.
+- Variáveis armazenam informações temporariamente na memória.
+- O tipo `real` permite trabalhar com números decimais.
+- A calculadora realizou soma, subtração, multiplicação e divisão.
+- Valores podem ser definidos diretamente no código sem entrada do usuário.
+- Parênteses controlam a ordem das operações matemáticas.
+- A área do quadrado é calculada por lado × lado.
+- A área do retângulo é calculada por lado maior × lado menor.
+- Porcentagens podem ser convertidas para decimal dividindo por 100.
+- Criar algoritmos próprios é uma das melhores formas de desenvolver lógica de programação.
