@@ -1982,17 +1982,25 @@ inicio
 
 # Explicando linha por linha
 
-## algoritmo "Somar dois valores"
+```text
+algoritmo "Somar dois valores"
+```
+
 
 Define o nome do algoritmo.
 
 Nesse caso, o objetivo é somar dois números.
 
-## var
+```text
+var
+```
 
 Indica a área onde as variáveis serão declaradas.
 
-## resultado, valor1, valor2: inteiro
+
+```text
+resultado, valor1, valor2: inteiro
+```
 
 Aqui são criadas três variáveis do tipo inteiro:
 
@@ -2002,27 +2010,38 @@ Aqui são criadas três variáveis do tipo inteiro:
 
 Como todas são do mesmo tipo, posso declarar na mesma linha.
 
-## inicio
+```text
+inicio
+```
 
 Indica o começo dos comandos do programa.
 
-## escreval("Digite o primeiro valor")
+```text
+escreval("Digite o primeiro valor")
+```
 
 Mostra uma mensagem pedindo o primeiro valor.
 
-## leia(valor1)
+```
+leia(valor1)
+```
 
 Lê o número digitado pelo usuário e guarda dentro da variável `valor1`.
 
-## escreval("Digite o segundo valor")
-
+```text
+escreval("Digite o segundo valor")
+```
 Mostra uma mensagem pedindo o segundo valor.
 
-## leia(valor2)
+```text
+leia(valor2)
+```
 
 Lê o segundo número digitado e guarda dentro da variável `valor2`.
 
-## resultado <- valor1 + valor2
+```text
+resultado <- valor1 + valor2
+```
 
 Essa é a linha do processamento.
 
@@ -2038,13 +2057,19 @@ Então posso ler assim:
 resultado recebe valor1 + valor2
 ```
 
-## escreval("O resultado da soma dos valores é ", resultado)
+---
+
+```text
+escreval("O resultado da soma dos valores é ", resultado)
+```
 
 Mostra na tela uma mensagem com o resultado da soma.
 
 Aqui acontece concatenação entre o texto e a variável `resultado`.
 
-**fimalgoritmo**
+```text
+fimalgoritmo
+```
 
 ---
 
