@@ -3004,25 +3004,25 @@ valFinal <- valCompra - desconto
 
 # Exemplo
 
-### Compra
+### Compra:
 
 ```text
 R$ 1.000
 ```
 
-### Desconto
+### Desconto:
 
 ```text
 15% de 1000 = 150
 ```
 
-### Valor final
+### Valor final:
 
 ```text
 1000 - 150 = 850
 ```
 
-### Resultado
+### Resultado:
 
 ```text
 Valor final = R$ 850
