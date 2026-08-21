@@ -3063,3 +3063,3993 @@ Além disso, comecei a criar algoritmos próprios, exercitando o raciocínio ló
 - A área do retângulo é calculada por lado maior × lado menor.
 - Porcentagens podem ser convertidas para decimal dividindo por 100.
 - Criar algoritmos próprios é uma das melhores formas de desenvolver lógica de programação.
+
+# Estruturas Condicionais (SE/SENÃO)
+
+## Ideia Principal
+
+Trabalhar com um dos conceitos mais importantes da programação: **tomada de decisão**.
+
+Até agora os algoritmos apenas executaram instruções em sequência:
+
+```text
+Início
+↓
+Executa passo 1
+↓
+Executa passo 2
+↓
+Executa passo 3
+↓
+Fim
+```
+
+Agora os programas começam a pensar de forma diferente:
+
+```text
+SE acontecer uma condição
+    faça uma coisa
+SENÃO
+    faça outra
+```
+
+É exatamente assim que sistemas reais funcionam.
+
+- **Exemplos:**
+  - Se a senha estiver correta → permitir acesso.
+  - Se o saldo for suficiente → realizar a compra.
+  - Se a média for maior que 5 → aprovar aluno.
+  - Se o funcionário ganhar menos de R$ 2.000 → conceder aumento.
+
+---
+
+# Cálculo de Combustível
+
+## Objetivo
+
+Calcule quanto será pago para abastecer um automóvel.
+
+---
+
+## Código
+
+```text
+algoritmo "Calculo Combustivel"
+
+var
+
+valorCombustivel, litrosCombustivel, resultado: real
+
+inicio
+
+escreval("Digite o valor do combustível:")
+leia(valorCombustivel)
+
+escreval("Digite a quantidade de litros abastecida:")
+leia(litrosCombustivel)
+
+escreval("")
+
+resultado <- valorCombustivel * litrosCombustivel
+
+escreval("O valor a ser pago será de R$ ", resultado)
+
+fimalgoritmo
+```
+
+---
+
+## Explicação Linha por Linha
+
+### Entrada de Dados
+
+```text
+leia(valorCombustivel)
+```
+
+Recebe o preço de cada litro.
+
+**Exemplo:**
+
+```text
+R$ 5,89
+```
+
+---
+
+```text
+leia(litrosCombustivel)
+```
+
+Recebe uma quantidade de litros abastecida.
+
+**Exemplo:**
+
+```text
+40 litros
+```
+
+---
+
+## Processamento
+
+```text
+resultado <- valorCombustivel * litrosCombustivel
+```
+
+Multiplicar o preço do litro pela quantidade de litros.
+
+**Exemplo:**
+
+```text
+5,89 × 40
+= 235,60
+```
+
+---
+
+## Saída de Dados
+
+```text
+escreval("O valor a ser pago será de R$ ", resultado)
+```
+
+Exibe o valor final do abastecimento.
+
+---
+
+# Cálculo de Combustível + Consumo do Veículo
+
+## Objetivo
+
+Além de calcular o valor pago pelo combustível, calcule também o consumo médio do veículo.
+
+---
+
+## Código
+
+```text
+algoritmo "Consumo do Veiculo"
+
+var
+
+valorCombustivel, litrosCombustivel, resultado: real
+kmPercorrido, kmLitro, consumo: real
+
+inicio
+
+escreval("Digite o valor do combustível:")
+leia(valorCombustivel)
+
+escreval("Digite a quantidade de litros abastecida:")
+leia(litrosCombustivel)
+
+escreval("Digite quantos Km/L o carro faz:")
+leia(kmLitro)
+
+escreval("Informe quantos quilômetros foram percorridos:")
+leia(kmPercorrido)
+
+resultado <- valorCombustivel * litrosCombustivel
+
+consumo <- kmPercorrido / litrosCombustivel
+
+escreval("O valor a ser pago será de R$ ", resultado)
+escreval("O seu consumo será de: ", consumo, " Km/L")
+
+fimalgoritmo
+```
+
+---
+
+**Entendendo o Consumo**
+
+A fórmula utilizada foi:
+
+```text
+Consumo = Km Percorrido ÷ Litros Gastos
+```
+
+- **Exemplo:**
+
+```text
+300 km percorridos
+25 litros consumidos
+```
+
+**Resultado:**
+
+```text
+300 ÷ 25 = 12 Km/L
+```
+
+Isso significa que o carro percorre **12 quilômetros para cada litro consumido**.
+
+---
+
+**Observação**
+
+Uma variável:
+
+```text
+kmLitro
+```
+
+foi lida, mas não utilizada no cálculo.
+
+O cálculo do consumo já é obtido através de:
+
+```text
+kmPercorrido / litrosCombustivel
+```
+
+Portanto, essa variável acaba não sendo utilizada nesse algoritmo.
+
+---
+
+# Hospedagem em Hotel (Exercício Feito por Mim)
+
+**Objetivo**
+
+Calcular o valor total de uma hospedagem.
+
+---
+
+**Situação**
+
+- Diária por pessoa: R$ 180
+- Quantidade de pessoas: 4
+- Quantidade de dias: 6
+
+---
+
+**Código**
+
+```text
+algoritmo "Hospedagem"
+
+var
+
+valorDiaria, dias, resultado, quantidadePessoas: real
+
+inicio
+
+escreval("Digite a quantidade de pessoas")
+leia(quantidadePessoas)
+
+escreval("Digite a quantidade de dias")
+leia(dias)
+
+valorDiaria <- 180
+
+resultado <- quantidadePessoas * valorDiaria * dias
+
+escreval("O valor a ser pago será de R$ ", resultado)
+
+fimalgoritmo
+```
+
+---
+
+**Explicando a Fórmula**
+
+```text
+resultado <- quantidadePessoas * valorDiaria * dias
+```
+
+O programa calcula:
+
+```text
+Quantidade de Pessoas
+×
+Valor da Diária
+×
+Quantidade de Dias
+```
+
+---
+
+**Exemplo**
+
+```text
+4 pessoas
+R$ 180 por diária
+6 dias
+```
+
+**Resultado:**
+
+```text
+4 × 180 × 6
+
+720 × 6
+
+4320
+```
+
+**Valor final:**
+
+```text
+R$ 4.320
+```
+
+---
+
+# Estrutura Condicional
+
+**O que é?**
+
+Uma estrutura condicional permite que o programa tome decisões.
+
+**Sintaxe:**
+
+```text
+se (condição) entao
+
+    comandos
+
+senao
+
+    outros comandos
+
+fimse
+```
+
+---
+
+> **Analogia**
+
+Imagine uma catraca de metrô.
+
+```text
+SE possuir bilhete
+    entrar
+SENÃO
+    bloquear entrada
+```
+
+É exatamente esse o raciocínio que o computador utiliza.
+
+---
+
+# Média Final com Condicional
+
+**Objetivo**
+
+Verificar se um aluno foi aprovado ou reprovado.
+
+---
+
+**Código**
+
+```text
+algoritmo "Media Final"
+
+var
+
+media, nota1, nota2, nota3, nota4: real
+
+inicio
+
+escreval("Algoritmo para calcular a Média Final")
+escreval("")
+
+escreval("Digite a nota do 1° bimestre")
+leia(nota1)
+
+escreval("Digite a nota do 2° bimestre")
+leia(nota2)
+
+escreval("Digite a nota do 3° bimestre")
+leia(nota3)
+
+escreval("Digite a nota do 4° bimestre")
+leia(nota4)
+
+media <- (nota1 + nota2 + nota3 + nota4) / 4
+
+se (media >= 5) entao
+
+   escreval("Aluno aprovado com média final: ", media)
+
+senao
+
+   escreval("Aluno reprovado com média final: ", media)
+
+fimse
+
+fimalgoritmo
+```
+
+**Como o Computador Decide**
+
+**Exemplo:**
+
+```text
+7
+8
+5
+6
+```
+
+**Média:**
+
+```text
+(7 + 8 + 5 + 6) / 4
+
+26 / 4
+
+6,5
+```
+
+**Teste:**
+
+```text
+6,5 >= 5
+```
+
+**Resultado:**
+
+```text
+Verdadeiro
+```
+
+**Mensagem:**
+
+```text
+Aluno aprovado
+```
+
+---
+
+# Hospedagem com Desconto
+
+**Objetivo**
+
+Conceder desconto para clientes que fiquem mais de 8 dias hospedados.
+
+---
+
+**Regra**
+
+```text
+Se ficar mais de 8 dias
+→ desconto de 15%
+```
+
+---
+
+**Código Corrigido**
+
+```text
+algoritmo "Hotel com Desconto"
+
+var
+
+valorDiaria, dias, resultado, quantidadePessoas: real
+desconto, valorDesconto: real
+
+inicio
+
+escreval("Digite a quantidade de pessoas")
+leia(quantidadePessoas)
+
+escreval("Digite a quantidade de dias")
+leia(dias)
+
+valorDiaria <- 180
+
+resultado <- quantidadePessoas * valorDiaria * dias
+
+se (dias > 8) entao
+
+   desconto <- 15/100
+
+   valorDesconto <- resultado - (resultado * desconto)
+
+   escreval("O valor com desconto é de R$ ", valorDesconto)
+
+senao
+
+   escreval("O valor a ser pago será de R$ ", resultado)
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Entendendo o Cálculo**
+
+**Exemplo:**
+
+```text
+Resultado = R$ 5.000
+```
+
+**Desconto:**
+
+```text
+15% = 0,15
+```
+
+**Valor descontado:**
+
+```text
+5000 × 0,15
+
+750
+```
+
+**Valor final:**
+
+```text
+5000 - 750
+
+4250
+```
+
+---
+
+# Reajuste Salarial (Exercício Feito por Mim)
+
+**Objetivo**
+
+Conceder aumento de 25% apenas para funcionários com salário inferior a R$ 2.000.
+
+---
+
+**Código**
+
+```text
+algoritmo "Reajuste Salarial"
+
+var
+
+salario, aumento, valorFinal: real
+nome: caractere
+
+inicio
+
+escreval("Digite o seu nome")
+leia(nome)
+
+escreval("Digite o seu salário")
+leia(salario)
+
+escreval("Funcionário: ", nome)
+
+se (salario < 2000) entao
+
+   aumento <- 25/100
+
+   valorFinal <- salario + (salario * aumento)
+
+   escreval("Seu salário foi de R$ ", salario,
+             " para R$ ", valorFinal)
+
+senao
+
+   escreval("Seu salário não terá aumento")
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Como o Cálculo Funciona**
+
+**Salário:**
+
+```text
+R$ 1.800
+```
+
+**Aumento:**
+
+```text
+25%
+```
+
+**Convertendo:**
+
+```text
+25 ÷ 100 = 0,25
+```
+
+**Calculando:**
+
+```text
+1800 × 0,25
+
+450
+```
+
+**Novo Salário:**
+
+```text
+1800 + 450
+
+2250
+```
+
+**Resultado:**
+
+```text
+R$ 2.250
+```
+
+---
+
+# Fundamentos
+
+As estruturas condicionais são responsáveis por dar **inteligência aos programas**.
+
+Sem elas, um programa apenas executa tarefas em sequência.
+
+Com elas, o programa consegue:
+
+- Comparar valores.
+- Tomar decisões.
+- Executar caminhos diferentes.
+- Resolver problemas mais complexos.
+
+Praticamente todos os sistemas modernos utilizam estruturas condicionais.
+
+**Exemplos:**
+
+- Login de usuário.
+- Sistemas bancários.
+- Jogos.
+- Aplicativos.
+- Sites.
+- Inteligência Artificial.
+
+Tudo depende de decisões lógicas.
+
+---
+
+# Resumo
+
+Nesta aula aprendi a criar algoritmos envolvendo cálculos de combustível, consumo de veículos, hospedagem em hotel e reajuste salarial. Também comecei a utilizar estruturas condicionais através dos comandos `SE`, `SENÃO` e `FIMSE`, permitindo que os programas tomem decisões com base em determinadas condições. Com isso, os algoritmos deixam de apenas executar operações em sequência e passam a reagir a diferentes situações, tornando-se mais próximos dos sistemas reais utilizados no mercado.
+
+---
+
+**Resumo Relâmpago**
+
+1. As estruturas condicionais permitem que o programa tome decisões.
+2. O comando `SE` testa uma condição lógica.
+3. O comando `SENÃO` executa uma alternativa quando a condição é falsa.
+4. O cálculo do valor do combustível é feito por preço × quantidade de litros.
+5. O consumo de combustível é calculado por Km percorrido ÷ litros consumidos.
+6. O valor da hospedagem depende da quantidade de pessoas e da quantidade de dias.
+7. Os descontos podem ser aplicados usando porcentagens convertidas para decimais.
+8. A média escolar é obtida somando as notas e dividindo pela quantidade de avaliações.
+9. Os reajustes salariais podem ser controlados através de condições lógicas.
+10. A tomada de decisão é uma das bases fundamentais da programação.
+
+
+# Estruturas Condicionais Encadeadas (SE, SENÃO SE e SENÃO)
+
+**Ideia Principal**
+
+Aqui aprofundei o uso das estruturas condicionais, permitindo que um algoritmo tome decisões mais complexas.
+
+Até agora eu usei apenas:
+
+```text
+SE condição
+    faça algo
+SENÃO
+    faça outra coisa
+FIMSE
+```
+
+Agora comecei a usar condições encadeadas:
+
+```text
+SE condição 1
+    faça algo
+SENÃO
+    SE condição 2
+        faça outra coisa
+    SENÃO
+        faça uma terceira coisa
+    FIMSE
+FIMSE
+```
+
+Esse tipo de estrutura é extremamente comum em sistemas reais porque normalmente existem várias possibilidades para uma mesma situação.
+
+**Exemplos:**
+
+- Aprovar, recuperar ou reprovar um aluno.
+- Calcular diferentes valores de frete.
+- Aplicar reajustes salariais diferentes.
+- Classificar clientes em categorias.
+- Definir descontos conforme o valor da compra.
+
+---
+
+# Média Escolar com Recuperação
+
+**Objetivo**
+
+Classificar um aluno em:
+
+- Aprovado.
+- Recuperação.
+- Reprovado.
+
+---
+
+**Código**
+
+```text
+algoritmo "Media Escolar"
+
+var
+
+media, n1, n2, n3, n4: real
+
+inicio
+
+escreval("Entre com a nota 1")
+leia(n1)
+
+escreval("Entre com a nota 2")
+leia(n2)
+
+escreval("Entre com a nota 3")
+leia(n3)
+
+escreval("Entre com a nota 4")
+leia(n4)
+
+media <- (n1 + n2 + n3 + n4) / 4
+
+se (media >= 6) entao
+
+   escreval("Aluno Aprovado")
+
+senao
+
+   se (media >= 5) entao
+
+      escreval("Aluno em Recuperação")
+
+   senao
+
+      escreval("Aluno Reprovado")
+
+   fimse
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Como o Algoritmo Pensa**
+
+### Primeira Verificação
+
+```text
+se (media >= 6)
+```
+
+O algoritmo pergunta:
+
+```text
+A média é maior ou igual a 6?
+```
+
+Se sim:
+
+```text
+Aluno Aprovado
+```
+
+O algoritmo termina essa decisão.
+
+---
+
+### Segunda Verificação
+
+Caso a primeira condição seja falsa:
+
+```text
+se (media >= 5)
+```
+
+Agora ele pergunta:
+
+```text
+A média é maior ou igual a 5?
+```
+
+Se sim:
+
+```text
+Aluno em Recuperação
+```
+
+---
+
+### Última Possibilidade
+
+Se nenhuma condição anterior for verdadeira:
+
+```text
+Aluno Reprovado
+```
+
+---
+
+### Exemplo 1
+
+**Notas:**
+
+```text
+8
+7
+6
+9
+```
+
+**Média:**
+
+```text
+(8 + 7 + 6 + 9) / 4
+
+30 / 4
+
+7,5
+```
+
+**Resultado:**
+
+```text
+Aluno Aprovado
+```
+
+---
+
+### Exemplo 2
+
+**Notas:**
+
+```text
+5
+5
+6
+4
+```
+
+**Média:**
+
+```text
+20 / 4
+
+5
+```
+
+**Resultado:**
+
+```text
+Aluno em Recuperação
+```
+
+---
+
+### Exemplo 3
+
+**Notas:**
+
+```text
+4
+3
+5
+4
+```
+
+**Média:**
+
+```text
+16 / 4
+
+4
+```
+
+**Resultado:**
+
+```text
+Aluno Reprovado
+```
+
+---
+
+# Sistema de Frete
+
+**Objetivo**
+
+Calcular o valor do frete de acordo com o valor da compra.
+
+---
+
+**Regras**
+
+| **Valor da Compra** | **Frete** |
+| ------------------- | --------- |
+| Acima de R$ 300     | Grátis    |
+| R$ 200 até R$ 299,99 | R$ 15,50 |
+| R$ 150 até R$ 199,99 | R$ 25,50 |
+| Abaixo de R$ 150    | R$ 37,50 |
+
+
+**Código Organizado**
+
+```text
+algoritmo "Frete"
+
+var
+
+valorDaCompra, valorFinal: real
+
+inicio
+
+escreval("Digite o valor da compra:")
+leia(valorDaCompra)
+
+se (valorDaCompra >= 300) entao
+
+   escreval("Frete Grátis")
+
+senao
+
+   se (valorDaCompra >= 200) entao
+
+      valorFinal <- valorDaCompra + 15.50
+
+      escreval("Você pagará R$ 15,50 de frete")
+      escreval("O valor total da compra é R$ ", valorFinal)
+
+   senao
+
+      se (valorDaCompra >= 150) entao
+
+         valorFinal <- valorDaCompra + 25.50
+
+         escreval("Você pagará R$ 25,50 de frete")
+         escreval("O valor total da compra é R$ ", valorFinal)
+
+      senao
+
+         valorFinal <- valorDaCompra + 37.50
+
+         escreval("Você pagará R$ 37,50 de frete")
+         escreval("O valor total da compra é R$ ", valorFinal)
+
+      fimse
+
+   fimse
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Entendendo a Lógica**
+
+Imagine uma loja virtual.
+
+Primeiro ela pergunta:
+
+```text
+Compra acima de R$ 300?
+```
+
+Se sim:
+
+```text
+Frete grátis
+```
+
+Caso contrário:
+
+```text
+Compra acima de R$ 200?
+```
+
+Se sim:
+
+```text
+Frete de R$ 15,50
+```
+
+Caso contrário:
+
+```text
+Compra acima de R$ 150?
+```
+
+Se sim:
+
+```text
+Frete de R$ 25,50
+```
+
+Caso contrário:
+
+```text
+Frete de R$ 37,50
+```
+
+---
+
+> **Analogia**
+
+Pense como uma escada de decisões:
+
+```text
+Compra >= 300 ?
+        ↓
+      Sim → Frete Grátis
+
+      Não
+        ↓
+
+Compra >= 200 ?
+        ↓
+      Sim → Frete 15,50
+
+      Não
+        ↓
+
+Compra >= 150 ?
+        ↓
+      Sim → Frete 25,50
+
+      Não
+        ↓
+
+Frete 37,50
+```
+
+---
+
+# Reajuste Salarial por Faixa (Exercício Feito por Mim)
+
+**Objetivo**
+
+Aplicar diferentes reajustes salariais conforme a faixa salarial.
+
+---
+
+**Regras**
+
+| **Salário** | **Reajuste** |
+| --- | --- |
+| Acima de R$ 3.000 | 5% |
+| Entre R$ 2.000 e R$ 2.999,99 | 10% |
+| Abaixo de R$ 2.000 | 15% |
+
+---
+
+**Código Organizado**
+
+```text
+algoritmo "Reajuste Salarial"
+
+var
+
+salario, valorFinal, aumento1, aumento2, aumento3: real
+nome: caractere
+
+inicio
+
+escreval("Digite o seu nome")
+leia(nome)
+
+escreval("Digite o seu salário")
+leia(salario)
+
+escreval("Funcionário: ", nome)
+
+se (salario >= 3000) entao
+
+   aumento1 <- 5/100
+
+   valorFinal <- salario + (salario * aumento1)
+
+   escreval("O seu salário teve um reajuste de 5%")
+   escreval("Foi de R$ ", salario, " para R$ ", valorFinal)
+
+senao
+
+   se (salario >= 2000) entao
+
+      aumento2 <- 10/100
+
+      valorFinal <- salario + (salario * aumento2)
+
+      escreval("O seu salário teve um reajuste de 10%")
+      escreval("Foi de R$ ", salario, " para R$ ", valorFinal)
+
+   senao
+
+      aumento3 <- 15/100
+
+      valorFinal <- salario + (salario * aumento3)
+
+      escreval("O seu salário teve um reajuste de 15%")
+      escreval("Foi de R$ ", salario, " para R$ ", valorFinal)
+
+   fimse
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Explicação da Lógica**
+
+O algoritmo verifica primeiro a maior faixa salarial.
+
+**1.**
+
+```text
+se (salario >= 3000)
+```
+
+Aplica:
+
+```text
+5%
+```
+
+---
+
+**2.**
+
+```text
+se (salario >= 2000)
+```
+
+Aplica:
+
+```text
+10%
+```
+
+---
+
+**3.**
+
+Todos os demais recebem:
+
+```text
+15%
+```
+
+---
+
+**Exemplo**
+
+**Salário:**
+
+```text
+R$ 2.500
+```
+
+O algoritmo verifica:
+
+```text
+2500 >= 3000?
+```
+
+Resultado:
+
+```text
+Falso
+```
+
+Depois:
+
+```text
+2500 >= 2000?
+```
+
+Resultado:
+
+```text
+Verdadeiro
+```
+
+Aplicar:
+
+```text
+10%
+```
+
+Cálculo:
+
+```text
+2500 × 0,10
+
+250
+```
+
+Novo salário:
+
+```text
+2500 + 250
+
+2750
+```
+
+**Resultado:**
+
+```text
+R$ 2.750
+```
+
+---
+
+**Fundamentos**
+
+As estruturas condicionais encadeadas permitem criar programas capazes de analisar diversas situações antes de tomar uma decisão.
+
+O fluxo normalmente funciona assim:
+
+```text
+Condição 1
+↓
+Condição 2
+↓
+Condição 3
+↓
+Resultado Final
+```
+
+Quanto mais condições existem, mais inteligente e próximo de um sistema real o algoritmo se torna.
+
+Praticamente qualquer sistema empresarial utiliza esse conceito diariamente.
+
+---
+
+# Resumo
+
+Nesta aula aprendi a utilizar estruturas condicionais encadeadas para resolver problemas com múltiplas possibilidades. Criei um sistema de aprovação escolar com recuperação, um cálculo de frete baseado em faixas de valor da compra e um sistema de reajuste salarial baseado em faixas salariais. Também compreendi que o computador analisa as condições de cima para baixo e executa apenas o bloco correspondente à primeira condição verdadeira encontrada.
+
+---
+
+**Resumo Relâmpago**
+
+1. Estruturas condicionais encadeadas permitem várias decisões no mesmo algoritmo.
+2. O computador verifica as condições de cima para baixo.
+3. Apenas o bloco da primeira condição verdadeira é executado.
+4. A média escolar pode gerar aprovação, recuperação ou reprovação.
+5. A média é calculada somando as notas e dividindo por 4.
+6. O sistema de frete utiliza faixas de valor da compra.
+7. Compras acima de R$ 300 recebem frete grátis.
+8. Os reajustes salariais podem variar de acordo com a faixa salarial.
+9. Percentuais são convertidos para decimal dividindo por 100.
+10. Condicionais são fundamentais para criar programas inteligentes e próximos da realidade.
+
+
+# Operadores Lógicos (`E` e `OU`)
+
+**Ideia Principal**
+
+Utilizar **operadores lógicos**, que permitem combinar duas ou mais condições dentro de uma estrutura `SE`.
+
+Até agora eu verificava apenas uma condição:
+
+```text
+SE média >= 6
+```
+
+Agora posso verificar várias condições ao mesmo tempo.
+
+**Exemplo:**
+
+```text
+SE média >= 6 E faltas <= 4
+```
+
+Ou:
+
+```text
+SE possui crachá OU é visitante autorizado
+```
+
+Esses operadores tornam os algoritmos muito mais inteligentes e próximos de situações reais.
+
+---
+
+# O que são Operadores Lógicos
+
+Os operadores lógicos servem para **combinar condições**.
+
+Os principais são:
+
+| **Operador** | **Significado** | **Resultado** |
+| --- | --- | --- |
+| `E` | Todas as condições devem ser verdadeiras | Verdadeiro somente se todas forem verdadeiras |
+| `OU` | Basta uma condição ser verdadeira | Verdadeiro se pelo menos uma for verdadeira |
+
+Esses operadores são usados em praticamente todas as linguagens de programação.
+
+---
+
+# Entendendo o Operador `E`
+
+**Como funciona?**
+
+O operador `E` exige que **todas** as condições sejam verdadeiras.
+
+Se apenas uma delas for falsa, toda a expressão será falsa.
+
+> **Analogia**
+
+Imagine entrar em um avião.
+
+Você só pode embarcar se:
+
+- Possuir passagem **E**
+- Apresentar um documento.
+
+Se faltar um dos dois, o embarque será negado.
+
+```text
+Passagem
+Documento
+→ Embarca
+```
+
+```text
+Sem passagem ou sem documento
+→ Não embarca
+```
+
+---
+
+# Exemplo — Verificação do Manifesto de Carga
+
+**Objetivo**
+
+Verificar se um caminhão pode ser liberado.
+
+**Regras:**
+
+- Deve possuir manifesto de carga.
+- O peso deve ser de até 15.000 kg.
+
+As duas condições precisam ser verdadeiras.
+
+---
+
+**Código**
+
+```text
+algoritmo "Liberacao de Carga"
+
+var
+
+documento: logico
+peso: real
+
+inicio
+
+escreval("Possui manifesto de carga? (V/F):")
+leia(documento)
+
+escreval("Peso da carga (kg):")
+leia(peso)
+
+se (documento = verdadeiro) e (peso <= 15000) entao
+
+   escreval("STATUS: LIBERADO")
+
+senao
+
+   escreval("STATUS: RETIDO")
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+# Explicação Linha por Linha
+
+## Variável Lógica
+
+```text
+documento: logico
+```
+
+O tipo `logico` armazena apenas dois valores:
+
+```text
+Verdadeiro
+Falso
+```
+
+É muito utilizado para perguntas que possuem apenas duas respostas possíveis.
+
+**Exemplos:**
+
+- Sim ou Não.
+- Ligado ou Desligado.
+- Verdadeiro ou Falso.
+
+---
+
+## Primeira Condição
+
+```text
+documento = verdadeiro
+```
+
+Verifica se o caminhão possui o manifesto de carga.
+
+---
+
+## Segunda Condição
+
+```text
+peso <= 15000
+```
+
+Verifica se o peso não ultrapassa o limite permitido.
+
+---
+
+## Operador `E`
+
+```text
+(documento = verdadeiro) e (peso <= 15000)
+```
+
+Significa:
+
+```text
+O caminhão somente será liberado
+SE possuir documento
+E
+o peso for menor ou igual a 15.000 kg.
+```
+
+---
+
+# Exemplos
+
+## Caso 1
+
+```text
+Documento = Verdadeiro
+Peso = 12.000
+```
+
+**Resultado:**
+
+```text
+STATUS: LIBERADO
+```
+
+---
+
+## Caso 2
+
+```text
+Documento = Falso
+Peso = 12.000
+```
+
+**Resultado:**
+
+```text
+STATUS: RETIDO
+```
+
+---
+
+## Caso 3
+
+```text
+Documento = Verdadeiro
+Peso = 18.000
+```
+
+**Resultado:**
+
+```text
+STATUS: RETIDO
+```
+
+# Entendendo o Operador `OU`
+
+**Como funciona?**
+
+O operador `OU` é mais flexível.
+
+Basta uma condição ser verdadeira para que toda a expressão seja verdadeira.
+
+> **Analogia**
+
+Imagine uma portaria.
+
+Você pode entrar se:
+
+- Ter crachá **OU**
+- Ser um visitante autorizado.
+
+Não é necessário possuir os dois.
+
+---
+
+## Exemplo — Controle de Acesso
+
+**Objetivo**
+
+Permitir a entrada de funcionários ou visitantes autorizados.
+
+---
+
+**Código**
+
+```text
+algoritmo "Controle de Acesso"
+
+var
+
+cracha, visitante: logico
+
+inicio
+
+escreval("Tem crachá? (V/F):")
+leia(cracha)
+
+escreval("É visitante autorizado? (V/F):")
+leia(visitante)
+
+se (cracha = verdadeiro) ou (visitante = verdadeiro) entao
+
+   escreval("ACESSO PERMITIDO")
+
+senao
+
+   escreval("ACESSO NEGADO")
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Como funciona?**
+
+O algoritmo pergunta:
+
+```text
+Possui crachá?
+```
+
+Se sim:
+
+```text
+Acesso permitido.
+```
+
+Caso contrário, pergunta:
+
+```text
+É visitante autorizado?
+```
+
+Se sim:
+
+```text
+Acesso permitido.
+```
+
+Somente quando as duas respostas forem falsas o acesso será negado.
+
+---
+
+**Exemplos**
+
+### Funcionário
+
+```text
+Crachá = Verdadeiro
+Visitante = Falso
+```
+
+**Resultado:**
+
+```text
+ACESSO PERMITIDO
+```
+
+---
+
+### Visitante
+
+```text
+Crachá = Falso
+Visitante = Verdadeiro
+```
+
+**Resultado:**
+
+```text
+ACESSO PERMITIDO
+```
+
+---
+
+### Pessoa não autorizada
+
+```text
+Crachá = Falso
+Visitante = Falso
+```
+
+**Resultado:**
+
+```text
+ACESSO NEGADO
+```
+
+---
+
+## Exemplo — Utilizando `E` e `OU` Juntos
+
+**Objetivo**
+
+Aprovar uma pessoa caso:
+
+- Tenha 30 anos ou mais **E** formação em TI.
+
+**OU**
+
+- Seja cliente VIP.
+
+---
+
+**Código**
+
+```text
+algoritmo "Selecao"
+
+var
+
+idade: inteiro
+formacao: caractere
+vip: logico
+
+inicio
+
+escreval("Digite a idade:")
+leia(idade)
+
+escreval("Digite a formação (TI/OUTRA):")
+leia(formacao)
+
+escreval("É cliente VIP? (V/F):")
+leia(vip)
+
+// Liberação se idade >= 30 e formação em TI ou cliente VIP
+
+se ((idade >= 30) e (formacao = "TI")) ou (vip = verdadeiro) entao
+
+   escreval("APROVADO")
+
+senao
+
+   escreval("NÃO APROVADO")
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Entendendo a Condição**
+
+A condição é:
+
+```text
+((idade >= 30) e (formacao = "TI")) ou (vip = verdadeiro)
+```
+
+Ela pode ser dividida em duas partes.
+
+**Primeira parte:**
+
+```text
+Idade maior ou igual a 30
+E
+Formação em TI
+```
+
+As duas condições precisam ser verdadeiras.
+
+---
+
+**Segunda parte:**
+
+```text
+É cliente VIP?
+```
+
+Se for VIP, já será aprovado, mesmo sem atender à primeira condição.
+
+---
+
+**Exemplos**
+
+### Caso 1
+
+```text
+35 anos
+Formação TI
+VIP = Falso
+```
+
+**Resultado:**
+
+```text
+APROVADO
+```
+
+---
+
+### Caso 2
+
+```text
+22 anos
+Formação OUTRA
+VIP = Verdadeiro
+```
+
+**Resultado:**
+
+```text
+APROVADO
+```
+
+---
+
+### Caso 3
+
+```text
+22 anos
+Formação OUTRA
+VIP = Falso
+```
+
+**Resultado:**
+
+```text
+NÃO APROVADO
+```
+
+---
+
+# Aprovação por Média e Faltas (Exercício Feito por Mim)
+
+**Objetivo**
+
+Verificar se um aluno foi aprovado considerando:
+
+- Média final.
+- Quantidade de faltas.
+
+---
+
+O aluno será aprovado quando:
+
+- Média maior ou igual a 5.
+- Média menor ou igual a 10.
+- No máximo 4 faltas.
+
+Todas essas condições precisam ser verdadeiras.
+
+---
+
+**Código**
+
+```text
+algoritmo "Aprovacao"
+
+var
+
+media: real
+falta: inteiro
+
+inicio
+
+escreval("Digite a sua média final:")
+leia(media)
+
+escreval("Digite o número de faltas:")
+leia(falta)
+
+se (media >= 5) e (media <= 10) e (falta <= 4) entao
+
+   escreval("Aluno APROVADO")
+
+senao
+
+   escreval("Aluno REPROVADO")
+
+fimse
+
+fimalgoritmo
+```
+
+---
+
+**Explicação da Condição**
+
+```text
+(media >= 5)
+```
+
+Verifica se a média mínima foi atingida.
+
+---
+
+```text
+(media <= 10)
+```
+
+Garante que a nota esteja dentro do limite máximo permitido.
+
+Embora normalmente a média nunca ultrapasse 10, essa verificação torna o algoritmo mais consistente e evita aceitar valores inválidos.
+
+---
+
+```text
+(falta <= 4)
+```
+
+Verifica se o aluno não ultrapassou o limite de faltas.
+
+---
+
+Como as três condições estão ligadas pelo operador `E`, todas precisam ser verdadeiras para que o aluno seja aprovado.
+
+---
+
+**Exemplo**
+
+**Aluno:**
+
+```text
+Média = 7,5
+Faltas = 3
+```
+
+**Verificações:**
+
+```text
+7,5 >= 5
+
+7,5 <= 10
+
+3 <= 4
+```
+
+**Resultado:**
+
+```text
+Aluno APROVADO
+```
+
+---
+
+**Outro exemplo**
+
+```text
+Média = 8
+
+Faltas = 7
+```
+
+Mesmo com média suficiente:
+
+```text
+Faltas > 4
+```
+
+**Resultado:**
+
+```text
+Aluno REPROVADO
+```
+
+Isso demonstra que basta uma das condições ligadas pelo operador `E` ser falsa para reprovar o aluno.
+
+---
+
+# Fundamentos
+
+Os operadores lógicos permitem criar regras mais completas e próximas das situações do mundo real.
+
+- O operador **`E`** exige que **todas** as condições sejam verdadeiras.
+- O operador **`OU`** exige que **pelo menos uma** condição seja verdadeira.
+
+Eles são amplamente utilizados em sistemas como:
+
+- Login de usuários.
+- Controle de acesso.
+- Análise de crédito.
+- Matrícula escolar.
+- Sistemas bancários.
+- Comércio eletrônico.
+- Jogos e aplicativos.
+
+Sem operadores lógicos, seria impossível criar programas capazes de tomar decisões complexas.
+
+---
+
+# Resumo
+
+Nesta aula aprendi a utilizar os operadores lógicos `E` e `OU` para combinar múltiplas condições em uma mesma estrutura `SE`. Desenvolvi algoritmos para liberação de cargas, controle de acesso, seleção de candidatos e aprovação de alunos, compreendendo como diferentes condições podem ser avaliadas simultaneamente. Também percebi que a combinação correta dos operadores lógicos é essencial para representar regras de negócio com precisão.
+
+---
+
+**Resumo Relâmpago**
+
+1. Operadores lógicos combinam duas ou mais condições em um algoritmo.
+2. O operador `E` exige que todas as condições sejam verdadeiras.
+3. O operador `OU` exige que pelo menos uma condição seja verdadeira.
+4. O tipo `logico` armazena apenas os valores Verdadeiro ou Falso.
+5. Condições podem verificar números, textos e valores lógicos.
+6. Parênteses ajudam a organizar e priorizar avaliações complexas.
+7. A combinação de `E` e `OU` permite criar regras mais sofisticadas.
+8. Operadores lógicos são usados em sistemas de acesso, vendas e cadastros.
+9. Uma condição falsa ligada por `E` torna toda a expressão falsa.
+10. O uso correto de operadores lógicos é fundamental para desenvolver algoritmos robustos e inteligentes.
+
+
+# Estrutura de Controle `ESCOLHA...CASO` (Switch Case)
+
+**Ideia Principal**
+
+Uma nova estrutura de decisão chamada **`ESCOLHA...CASO`**, equivalente ao `switch case` em diversas linguagens de programação.
+
+Até agora, todas as decisões foram feitas utilizando vários comandos `SE`, `SENÃO` e `SENÃO SE`. Porém, quando existem muitas opções possíveis para um mesmo valor, escrever vários `SE` deixa o código mais longo e difícil de ler.
+
+Para esses casos existe o comando **`ESCOLHA...CASO`**, que torna o algoritmo mais organizado e fácil de entender.
+
+---
+
+# O que é o `ESCOLHA...CASO`?
+
+Uma estrutura `ESCOLHA...CASO` é utilizada quando uma variável pode assumir **vários valores diferentes**, e cada valor executa uma ação específica.
+
+Sua estrutura geral é:
+
+```text
+escolha variavel
+
+   caso valor1
+      comandos
+
+   caso valor2
+      comandos
+
+   caso valor3
+      comandos
+
+   outrocaso
+      comandos
+
+fimescolha
+```
+
+---
+
+# Quando Utilizar?
+
+O `ESCOLHA...CASO` é indicado quando há diversas possibilidades para **uma mesma variável**.
+
+**Exemplos:**
+
+- Dias da semana.
+- Meses do ano.
+- Menu de opções.
+- Calculadoras.
+- Sistemas bancários.
+- Caixas eletrônicos.
+- Jogos.
+- Sistemas de cadastro.
+
+Em vez de fazer várias comparações com `SE`, basta verificar o valor da variável.
+
+---
+
+> **Analogia**
+
+Imagine um elevador.
+
+Você aperta um botão.
+
+Dependendo do número escolhido, ele leva para um andar diferente.
+
+```text
+Botão 1 → Térreo
+
+Botão 2 → Primeiro andar
+
+Botão 3 → Segundo andar
+
+Botão 4 → Terceiro andar
+```
+
+É exatamente esse comportamento que o comando `ESCOLHA` possui.
+
+---
+
+# Exemplo — Descobrir o Dia da Semana
+
+**Objetivo**
+
+Mostrar o dia da semana correspondente ao número digitado.
+
+---
+
+**Código**
+
+```text
+algoritmo "Escolha-Caso"
+
+var
+
+diaDaSemana: inteiro
+
+inicio
+
+escreval("Digite um número entre 1 e 7 para saber o dia da semana")
+leia(diaDaSemana)
+
+escolha diaDaSemana
+
+   caso 1
+      escreval("Domingo")
+
+   caso 2
+      escreval("Segunda-feira")
+
+   caso 3
+      escreval("Terça-feira")
+
+   caso 4
+      escreval("Quarta-feira")
+
+   caso 5
+      escreval("Quinta-feira")
+
+   caso 6
+      escreval("Sexta-feira")
+
+   caso 7
+      escreval("Sábado")
+
+   outrocaso
+
+      escreval("Você digitou um valor inválido")
+
+fimescolha
+
+fimalgoritmo
+```
+
+---
+
+# Explicação Linha por Linha
+
+## Leitura da Variável
+
+```text
+leia(diaDaSemana)
+```
+
+Recebe um número digitado pelo usuário.
+
+**Exemplo:**
+
+```text
+4
+```
+
+---
+
+## Estrutura `ESCOLHA`
+
+```text
+escolha diaDaSemana
+```
+
+O computador analisa o valor armazenado na variável.
+
+Por exemplo:
+
+```text
+diaDaSemana = 4
+```
+
+Então ele procura:
+
+```text
+caso 4
+```
+
+**Resultado:**
+
+```text
+Quarta-feira
+```
+
+---
+
+## `outrocaso`
+
+```text
+outrocaso
+```
+
+É executado quando nenhum dos casos corresponde ao valor informado.
+
+**Exemplo:**
+
+```text
+Usuário digitou:
+
+15
+```
+
+**Resultado:**
+
+```text
+Você digitou um valor inválido.
+```
+
+---
+
+# Calculadora Utilizando `ESCOLHA`
+
+**Objetivo**
+
+Criar uma calculadora simples.
+
+O usuário escolhe qual operação deseja realizar.
+
+---
+
+**Código**
+
+```text
+algoritmo "Calculadora"
+
+var
+
+calculo: inteiro
+valor1, valor2, result: real
+
+inicio
+
+escreval("Digite o primeiro valor:")
+leia(valor1)
+
+escreval("Digite o segundo valor:")
+leia(valor2)
+
+escreval("Escolha a operação matemática")
+escreval("1 - Adição")
+escreval("2 - Subtração")
+escreval("3 - Multiplicação")
+escreval("4 - Divisão")
+
+leia(calculo)
+
+escolha calculo
+
+   caso 1
+      result <- valor1 + valor2
+      escreval("O resultado é ", result)
+
+   caso 2
+      result <- valor1 - valor2
+      escreval("O resultado é ", result)
+
+   caso 3
+      result <- valor1 * valor2
+      escreval("O resultado é ", result)
+
+   caso 4
+      result <- valor1 / valor2
+      escreval("O resultado é ", result)
+
+   outrocaso
+      escreval("Você digitou um valor inválido.")
+
+fimescolha
+
+fimalgoritmo
+```
+
+---
+
+# Como o Algoritmo Funciona
+
+Primeiro o usuário informa dois números.
+
+Depois escolhe a operação.
+
+**Exemplo:**
+
+```text
+Valor 1 = 20
+
+Valor 2 = 10
+
+Operação = 3
+```
+
+O computador encontra:
+
+```text
+caso 3
+```
+
+Executa:
+
+```text
+20 × 10
+```
+
+**Resultado:**
+
+```text
+200
+```
+
+---
+
+**Observação**
+
+Perceba que **somente um dos casos será executado**.
+
+Os demais são ignorados.
+
+Isso torna o algoritmo mais organizado e fácil de entender.
+
+---
+
+# Sistema de Doação
+
+**Objetivo**
+
+Criar um menu de doações.
+
+---
+
+**Código**
+
+```text
+algoritmo "Doacao"
+
+var
+
+valor: real
+doacao: inteiro
+
+inicio
+
+escreval("Doação para uma pessoa bem humilde (Eu)")
+escreval("")
+escreval("Digite o número de acordo com a sua escolha")
+escreval("")
+escreval("1 - Doar R$ 10,00")
+escreval("2 - Doar R$ 25,00")
+escreval("3 - Doar R$ 50,00")
+escreval("4 - Doar outro valor")
+escreval("5 - Cancelar a doação")
+
+leia(doacao)
+
+escolha doacao
+
+   caso 1
+      escreval("Você doou R$ 10,00")
+
+   caso 2
+      escreval("Você doou R$ 25,00")
+
+   caso 3
+      escreval("Você doou R$ 50,00")
+
+   caso 4
+      escreval("Digite o valor desejado")
+      leia(valor)
+      escreval("Você doou R$ ", valor)
+
+   caso 5
+      escreval("Você doou o total de R$ 0,00")
+
+   outrocaso
+      escreval("Valor inválido")
+
+fimescolha
+
+fimalgoritmo
+```
+
+---
+
+# Explicação
+
+Esse algoritmo simula um menu.
+
+Cada número representa uma opção.
+
+```text
+1 → Doação de R$ 10,00
+
+2 → Doação de R$ 25,00
+
+3 → Doação de R$ 50,00
+
+4 → Valor personalizado
+
+5 → Cancelar
+```
+
+É exatamente a mesma lógica utilizada em caixas eletrônicos, aplicativos e menus de sistemas.
+
+---
+
+# Cálculo de Frete por Região
+
+**Objetivo**
+
+Calcular o valor final de uma compra de acordo com a região de entrega.
+
+---
+
+**Regras**
+
+| **Região** | **Frete** |
+| --- | --- |
+| Sudeste | Grátis |
+| Sul | R$ 10,00 |
+| Centro-Oeste | R$ 25,00 |
+| Norte | R$ 50,00 |
+| Nordeste | R$ 40,00 |
+
+---
+
+**Código**
+
+```text
+algoritmo "Frete por Regiao"
+
+var
+
+valorF, valorC: real
+frete: inteiro
+
+inicio
+
+escreval("Digite o valor da compra")
+leia(valorC)
+
+escreval("Digite o número da região")
+escreval("1 - Sudeste")
+escreval("2 - Sul")
+escreval("3 - Centro-Oeste")
+escreval("4 - Norte")
+escreval("5 - Nordeste")
+
+leia(frete)
+
+escolha frete
+
+   caso 1
+
+      escreval("O valor da sua compra é de R$ ", valorC)
+      escreval("O seu frete é grátis")
+
+   caso 2
+
+      valorF <- valorC + 10
+
+      escreval("O valor da sua compra é de R$ ", valorC)
+      escreval("O valor do frete é de R$ 10,00")
+      escreval("O valor final a ser pago é de R$ ", valorF)
+
+   caso 3
+
+      valorF <- valorC + 25
+
+      escreval("O valor da sua compra é de R$ ", valorC)
+      escreval("O valor do frete é de R$ 25,00")
+      escreval("O valor final a ser pago é de R$ ", valorF)
+
+   caso 4
+
+      valorF <- valorC + 50
+
+      escreval("O valor da sua compra é de R$ ", valorC)
+      escreval("O valor do frete é de R$ 50,00")
+      escreval("O valor final a ser pago é de R$ ", valorF)
+
+   caso 5
+
+      valorF <- valorC + 40
+
+      escreval("O valor da sua compra é de R$ ", valorC)
+      escreval("O valor do frete é de R$ 40,00")
+      escreval("O valor final a ser pago é de R$ ", valorF)
+
+   outrocaso
+
+      escreval("Número inválido")
+
+fimescolha
+
+fimalgoritmo
+```
+
+---
+
+# Como o Algoritmo Funciona
+
+Primeiro o usuário informa o valor da compra.
+
+Depois escolhe a região.
+
+Dependendo da região, o programa adiciona um valor diferente ao frete.
+
+**Exemplo:**
+
+```text
+Compra = R$ 200,00
+
+Região = Norte
+```
+
+O algoritmo encontra:
+
+```text
+caso 4
+```
+
+Executa:
+
+```text
+200 + 50
+```
+
+**Resultado:**
+
+```text
+Valor final = R$ 250,00
+```
+
+---
+
+# Quando Utilizar `ESCOLHA`?
+
+Se esse algoritmo fosse desenvolvido utilizando apenas `SE`, seria necessário comparar a mesma variável diversas vezes.
+
+Com `ESCOLHA`, o código fica:
+
+- Mais organizado.
+- Mais fácil de ler.
+- Mais simples de manter.
+- Mais intuitivo.
+
+Por isso, quando existem muitas opções fixas, `ESCOLHA...CASO` costuma ser uma boa opção.
+
+---
+
+# Fundamentos
+
+Uma estrutura `ESCOLHA...CASO` é utilizada quando uma única variável pode assumir vários valores possíveis, e cada valor corresponde a uma ação diferente.
+
+Ela pode substituir longas sequências de `SE...SENÃO`, deixando o algoritmo mais limpo e organizado.
+
+Esse recurso é amplamente utilizado em:
+
+- Menus de sistemas.
+- Calculadoras.
+- Caixas eletrônicos.
+- Aplicativos.
+- Jogos.
+- Sistemas de cadastro.
+
+---
+
+# Resumo
+
+Nesta aula aprendi a utilizar a estrutura `ESCOLHA...CASO` (`switch case`) para criar algoritmos com múltiplas opções de forma organizada. Desenvolvi exemplos para identificar o dia da semana, construir uma calculadora, criar um menu de doações e calcular o frete conforme a região de entrega. Também entendi que essa estrutura é ideal quando uma única variável determina qual bloco de código será executado.
+
+---
+
+# Resumo Relâmpago
+
+1. `ESCOLHA...CASO` é usado quando uma variável possui várias opções possíveis.
+2. É equivalente ao `switch case` em outras linguagens de programação.
+3. Apenas um `caso` é executado por vez.
+4. `outrocaso` trata valores que não correspondem a nenhuma opção válida.
+5. Essa estrutura deixa o código mais organizado do que vários `SE`.
+6. É muito utilizada em menus e sistemas com opções fixas.
+7. Pode ser aplicada em calculadoras, cadastros e controles de acesso.
+8. Cada `caso` representa uma ação específica para um determinado valor.
+9. O algoritmo analisa a variável e executa o caso correspondente.
+10. `ESCOLHA...CASO` é uma das principais estruturas de controle da programação.
+
+# Estruturas de Controle de Repetição (Laços de Repetição)
+
+## Ideia Principal
+
+As **estruturas de repetição**, também chamadas de **laços de repetição** ou **loops**, permitem que um mesmo bloco de código seja executado várias vezes, sem a necessidade de escrever as mesmas instruções repetidamente.
+
+Imagine que seja necessário imprimir uma mensagem **100 vezes**.
+
+Sem uma estrutura de repetição, seria preciso escrever:
+
+```text
+escreval("Olá")
+escreval("Olá")
+escreval("Olá")
+...
+100 vezes
+```
+
+Isso seria trabalhoso e pouco eficiente.
+
+Com um laço de repetição, basta escrever:
+
+```text
+Repita 100 vezes
+    escreval("Olá")
+```
+
+O computador faz o restante automaticamente.
+
+---
+
+## O que são Estruturas de Repetição?
+
+São estruturas utilizadas quando uma determinada tarefa precisa ser realizada diversas vezes.
+
+O programa continuará repetindo as instruções **até que uma condição de parada seja satisfeita**.
+
+Essas estruturas são muito utilizadas em situações como:
+
+- Cadastro de vários clientes.
+- Leitura de notas de alunos.
+- Impressão de listas.
+- Tabuadas.
+- Jogos.
+- Sistemas bancários.
+- Inteligência Artificial.
+- Processamento de grandes quantidades de dados.
+
+Sem os laços de repetição, praticamente qualquer programa moderno seria muito mais complexo.
+
+---
+
+## Variável Contador
+
+Durante uma repetição, normalmente é necessário saber **quantas vezes o laço já foi executado**.
+
+Para isso, utiliza-se uma **variável contador**.
+
+Os nomes mais utilizados são:
+
+```text
+i
+
+ou
+
+j
+```
+
+Esses nomes são uma convenção entre programadores.
+
+Nada impede a utilização de outro nome, mas `i` e `j` são os mais comuns por serem curtos e muito utilizados na programação.
+
+### Exemplo
+
+```text
+i <- 1
+```
+
+A cada repetição:
+
+```text
+i <- i + 1
+```
+
+Assim, o contador vai aumentando:
+
+```text
+1
+
+2
+
+3
+
+4
+
+5
+```
+
+---
+
+# Principais Estruturas de Repetição
+
+No VisualG existem três estruturas principais:
+
+## `PARA...FAÇA` (`for`)
+
+Utilizada quando já sabemos quantas vezes a repetição ocorrerá.
+
+---
+
+## `ENQUANTO...FAÇA` (`while`)
+
+Utilizada quando a repetição depende de uma condição.
+
+Primeiro verifica a condição.
+
+Depois executa o código.
+
+---
+
+## `REPITA...ATÉ` (`do...while`)
+
+Executa o código primeiro.
+
+Depois verifica a condição de parada.
+
+Isso garante que o bloco será executado pelo menos uma vez.
+
+---
+
+# Estrutura `PARA...FAÇA` (`for`)
+
+## Quando utilizar?
+
+Quando já sabemos exatamente quantas vezes uma ação será repetida.
+
+Exemplos:
+
+- Mostrar os números de 1 a 100.
+- Ler as notas de 30 alunos.
+- Imprimir uma mensagem 10 vezes.
+
+---
+
+## Código
+
+```text
+algoritmo "Para"
+
+var
+
+x, z, i: inteiro
+
+inicio
+
+escreval("Algoritmo para repetir uma ação 5 vezes")
+escreval("Para cada ação, digite um número inteiro")
+escreval("")
+escreval("Digite um valor inteiro")
+
+para i de 1 ate 5 faca
+
+   leia(x)
+
+   z <- x * 3
+
+   escreval("O valor digitado ", x,
+             " multiplicado por 3 é: ", z)
+
+fimpara
+
+fimalgoritmo
+```
+
+---
+
+## Explicação Linha por Linha
+
+### O contador
+
+```text
+para i de 1 ate 5 faca
+```
+
+Significa:
+
+```text
+Comece com i = 1
+
+Execute o código
+
+Depois aumente automaticamente para:
+
+2
+
+3
+
+4
+
+5
+
+Quando passar de 5, o laço termina.
+```
+
+Não é necessário escrever:
+
+```text
+i <- i + 1
+```
+
+O próprio comando `PARA` faz isso automaticamente.
+
+---
+
+### Leitura
+
+```text
+leia(x)
+```
+
+A cada repetição, o usuário informa um novo número.
+
+---
+
+### Processamento
+
+```text
+z <- x * 3
+```
+
+Multiplica o número informado por 3.
+
+---
+
+### Saída
+
+```text
+escreval(...)
+```
+
+Mostra o resultado da multiplicação.
+
+---
+
+## Exemplo
+
+Entradas:
+
+```text
+2
+
+5
+
+8
+
+10
+
+12
+```
+
+Resultados:
+
+```text
+6
+
+15
+
+24
+
+30
+
+36
+```
+
+---
+
+# Estrutura `ENQUANTO...FAÇA` (`while`)
+
+## Como funciona?
+
+O `ENQUANTO` verifica a condição **antes** de executar o bloco.
+
+Se a condição for falsa logo no início, o laço não será executado nenhuma vez.
+
+---
+
+## Código
+
+```text
+algoritmo "Enquanto"
+
+var
+
+x, z, i: inteiro
+
+inicio
+
+escreval("Algoritmo para repetir uma ação 5 vezes")
+escreval("Para cada ação, digite um número inteiro")
+escreval("")
+escreval("Digite um valor inteiro")
+
+leia(x)
+
+i <- 1
+
+enquanto (i <= 5) faca
+
+   z <- x * 3
+
+   escreval(z)
+
+   i <- i + 1
+
+fimenquanto
+
+fimalgoritmo
+```
+
+---
+
+## O que acontece?
+
+O número é digitado apenas uma vez.
+
+### Exemplo
+
+```text
+x = 8
+```
+
+Depois o algoritmo faz:
+
+```text
+8 × 3 = 24
+```
+
+Cinco vezes.
+
+Resultado:
+
+```text
+24
+
+24
+
+24
+
+24
+
+24
+```
+
+---
+
+## O contador
+
+Aqui o contador precisa ser atualizado manualmente.
+
+```text
+i <- i + 1
+```
+
+Se essa linha fosse esquecida, a condição:
+
+```text
+i <= 5
+```
+
+Nunca deixaria de ser verdadeira.
+
+O programa entraria em um **laço infinito**, executando o mesmo bloco sem parar.
+
+---
+
+# Outro Exemplo com `ENQUANTO`
+
+Agora a leitura do número foi colocada **dentro do laço**.
+
+## Código
+
+```text
+algoritmo "Enquanto"
+
+var
+
+x, z, i: inteiro
+
+inicio
+
+i <- 1
+
+enquanto (i <= 5) faca
+
+   leia(x)
+
+   z <- x * 3
+
+   escreval(z)
+
+   i <- i + 1
+
+fimenquanto
+
+fimalgoritmo
+```
+
+---
+
+## Diferença para o Exemplo Anterior
+
+No primeiro exemplo:
+
+```text
+O número é digitado apenas uma vez.
+```
+
+No segundo:
+
+```text
+O usuário informa um número diferente a cada repetição.
+```
+
+### Exemplo
+
+Entradas:
+
+```text
+2
+
+4
+
+6
+
+8
+
+10
+```
+
+Resultados:
+
+```text
+6
+
+12
+
+18
+
+24
+
+30
+```
+
+Essa pequena mudança altera completamente o comportamento do algoritmo.
+
+---
+
+# Estrutura `REPITA...ATÉ` (`do...while`)
+
+## Como funciona?
+
+Diferentemente do `ENQUANTO`, o `REPITA` executa o bloco primeiro.
+
+Somente depois verifica a condição de parada.
+
+Por isso, ele sempre é executado pelo menos uma vez.
+
+---
+
+## Código
+
+```text
+algoritmo "Repita"
+
+var
+
+x, z, i: inteiro
+
+inicio
+
+i <- 1
+
+repita
+
+   leia(x)
+
+   z <- x * 3
+
+   escreval(z)
+
+   i <- i + 1
+
+ate (i > 5)
+
+fimalgoritmo
+```
+
+---
+
+## Explicação
+
+O algoritmo funciona assim:
+
+```text
+1ª repetição
+
+↓
+
+Verifica a condição
+
+↓
+
+2ª repetição
+
+↓
+
+Verifica a condição
+
+↓
+
+...
+
+↓
+
+Quando i for maior que 5
+
+↓
+
+Encerra
+```
+
+No `REPITA`, a condição representa **o momento de parar**, e não a condição para continuar.
+
+---
+
+# Comparando `ENQUANTO` e `REPITA`
+
+| `ENQUANTO` (`while`) | `REPITA` (`do...while`) |
+|---|---|
+| Verifica a condição antes de executar | Executa primeiro e verifica depois |
+| Pode não executar nenhuma vez | Executa pelo menos uma vez |
+| Muito utilizado quando a condição precisa ser validada antes | Muito utilizado quando é necessário executar pelo menos uma vez |
+
+---
+
+# Fundamentos
+
+As estruturas de repetição permitem que um programa execute uma mesma tarefa várias vezes de forma organizada.
+
+Cada estrutura possui uma finalidade diferente:
+
+- `PARA...FAÇA`: utilizado quando sabemos quantas vezes o bloco será repetido.
+- `ENQUANTO...FAÇA`: utilizado quando a repetição depende de uma condição verificada antes da execução.
+- `REPITA...ATÉ`: utilizado quando o bloco precisa ser executado pelo menos uma vez.
+
+Essas estruturas são fundamentais para criar programas capazes de processar grandes quantidades de informações sem repetir manualmente o mesmo código.
+
+---
+
+# Resumo
+
+Nesta aula aprendi a utilizar estruturas de repetição para executar blocos de código várias vezes. Estudei as estruturas `PARA...FAÇA`, `ENQUANTO...FAÇA` e `REPITA...ATÉ`, compreendendo as diferenças entre elas e quando cada uma deve ser utilizada. Também aprendi a utilizar variáveis contadoras para controlar a quantidade de repetições e entendi a importância de atualizar corretamente o contador para evitar laços infinitos.
+
+## Resumo Relâmpago
+
+1. Estruturas de repetição permitem executar um bloco de código várias vezes.
+2. Também são chamadas de laços de repetição ou loops.
+3. A variável `i` é frequentemente utilizada como contador.
+4. O `PARA...FAÇA` é utilizado quando sabemos quantas vezes o laço será executado.
+5. O `PARA` atualiza automaticamente o contador.
+6. O `ENQUANTO...FAÇA` verifica a condição antes de executar o bloco.
+7. O `ENQUANTO` pode não executar nenhuma vez.
+8. O contador do `ENQUANTO` normalmente precisa ser atualizado manualmente.
+9. O `REPITA...ATÉ` executa o bloco antes de verificar a condição.
+10. O `REPITA...ATÉ` sempre executa o bloco pelo menos uma vez.
+11. Esquecer de atualizar um contador pode causar um laço infinito.
+12. Estruturas de repetição são fundamentais para automatizar tarefas e processar grandes quantidades de dados.
+
+
+# Tabuada Utilizando `REPITA`
+
+## Objetivo
+
+Mostrar a tabuada de um número de 1 a 10.
+
+---
+
+## Código
+
+```text
+algoritmo "Tabuada"
+
+var
+
+numero, contagem: inteiro
+
+inicio
+
+contagem <- 1
+
+escreva("Mostre a tabuada do número: ")
+leia(numero)
+
+repita
+
+   escreval(numero, " x ", contagem,
+            " = ", numero * contagem)
+
+   contagem <- contagem + 1
+
+ate (contagem > 10)
+
+fimalgoritmo
+```
+
+---
+
+## Explicação Linha por Linha
+
+### Contador
+
+```text
+contagem <- 1
+```
+
+A tabuada sempre começa no número 1.
+
+---
+
+### `escreva`
+
+```text
+escreva(...)
+```
+
+Diferente de:
+
+```text
+escreval(...)
+```
+
+O comando `escreva` **não pula para a próxima linha**, permitindo que o usuário digite o valor na mesma linha da mensagem.
+
+### Exemplo
+
+```text
+Mostre a tabuada do número: 7
+```
+
+Já `escreval` faria:
+
+```text
+Mostre a tabuada do número:
+
+7
+```
+
+---
+
+### Impressão
+
+```text
+numero * contagem
+```
+
+Se o usuário informar:
+
+```text
+7
+```
+
+O algoritmo gera:
+
+```text
+7 x 1 = 7
+
+7 x 2 = 14
+
+7 x 3 = 21
+
+...
+
+7 x 10 = 70
+```
+
+---
+
+# Fundamentos
+
+As estruturas de repetição permitem que um bloco de código seja executado várias vezes de forma automática, eliminando a necessidade de escrever instruções repetidas.
+
+Cada tipo de laço possui uma finalidade específica:
+
+- **`PARA` (`for`)**: ideal quando a quantidade de repetições é conhecida.
+- **`ENQUANTO` (`while`)**: ideal quando a repetição depende de uma condição avaliada antes da execução.
+- **`REPITA...ATÉ` (`do...while`)**: ideal quando o bloco precisa ser executado pelo menos uma vez.
+
+Escolher a estrutura correta torna o algoritmo mais eficiente, organizado e fácil de manter.
+
+---
+
+# Resumo
+
+Nesta aula aprendi as três principais estruturas de repetição do VisualG: `PARA`, `ENQUANTO` e `REPITA...ATÉ`. Também compreendi a importância de uma variável contador, como `i` ou `j`, para controlar quantas vezes um laço será executado.
+
+Desenvolvi exemplos de multiplicação repetitiva e uma tabuada, entendendo as diferenças entre cada estrutura e quando utilizar cada uma delas.
+
+## Resumo Relâmpago
+
+1. Estruturas de repetição executam um mesmo bloco de código várias vezes.
+2. Uma variável contador controla quantas vezes o laço será executado.
+3. `PARA` (`for`) é usado quando o número de repetições é conhecido.
+4. `ENQUANTO` (`while`) verifica a condição antes de executar o bloco.
+5. `REPITA...ATÉ` (`do...while`) executa o bloco antes de verificar a condição.
+6. O contador deve ser atualizado manualmente no `ENQUANTO` e no `REPITA`.
+7. Esquecer de atualizar o contador pode causar um laço infinito.
+8. `escreva` não quebra linha; `escreval` quebra a linha após a mensagem.
+9. A tabuada é um exemplo clássico de uso de estruturas de repetição.
+10. Os laços de repetição são fundamentais para automatizar tarefas repetitivas em qualquer linguagem de programação.
+
+---
+
+# Estruturas de Dados: Vetores e Matrizes
+
+## Ideia Principal
+
+Nesta parte comecei a estudar **Estruturas de Dados**, mais especificamente **vetores** e uma introdução às **matrizes**.
+
+Até agora, sempre que era necessário armazenar vários valores, era possível criar várias variáveis diferentes.
+
+### Exemplo
+
+```text
+media1
+media2
+media3
+media4
+media5
+...
+```
+
+Esse método funciona, mas rapidamente deixa o algoritmo grande e difícil de manter.
+
+Para resolver esse problema, existem os **vetores**, que permitem armazenar vários valores do mesmo tipo utilizando apenas um único nome de variável.
+
+---
+
+## O que são Estruturas de Dados?
+
+Estruturas de dados são formas organizadas de armazenar informações na memória do computador.
+
+Elas facilitam:
+
+- Armazenar e organizar os dados.
+- Acessar informações rapidamente.
+- Reduzir a quantidade de variáveis.
+- Tornar os algoritmos mais simples e organizados.
+
+Existem diversos tipos de estruturas de dados. Entre as mais básicas estão:
+
+- Vetores, que possuem uma dimensão.
+- Matrizes, que possuem duas dimensões.
+
+---
+
+# Vetor
+
+Um **vetor** é uma variável capaz de armazenar **vários valores do mesmo tipo**.
+
+Ao invés de criar várias variáveis diferentes:
+
+```text
+nota1
+nota2
+nota3
+nota4
+```
+
+Podemos criar apenas:
+
+```text
+nota[]
+```
+
+Cada posição desse vetor armazenará um valor diferente.
+
+---
+
+> ## Analogia
+
+Imagine um armário com várias gavetas.
+
+O armário inteiro possui apenas um nome:
+
+```text
+ARMÁRIO
+```
+
+Mas cada gaveta possui um número:
+
+```text
+ARMÁRIO[0]
+
+ARMÁRIO[1]
+
+ARMÁRIO[2]
+
+ARMÁRIO[3]
+```
+
+Cada gaveta guarda uma informação diferente.
+
+É exatamente assim que um vetor funciona.
+
+---
+
+## Índices do Vetor
+
+Uma característica importante do VisualG é que o índice do vetor pode começar em `0`.
+
+### Exemplo
+
+```text
+vetor[0]
+
+vetor[1]
+
+vetor[2]
+
+vetor[3]
+```
+
+Embora existam quatro posições, elas são numeradas de **0 a 3**.
+
+Isso acontece porque o índice identifica cada posição dentro do vetor.
+
+Essa característica também está presente em linguagens como:
+
+- C
+- C++
+- Java
+- JavaScript
+- Python
+- C#
+
+Por isso, é importante se acostumar desde o início com esse tipo de indexação.
+
+---
+
+# Declarando um Vetor
+
+### Exemplo
+
+```text
+vet: vetor[0..2] de inteiro
+```
+
+Vamos entender essa declaração.
+
+### `vet`
+
+```text
+vet
+```
+
+É o nome do vetor.
+
+---
+
+### `vetor`
+
+```text
+vetor
+```
+
+Indica que essa variável será um vetor.
+
+---
+
+### `[0..2]`
+
+```text
+[0..2]
+```
+
+Define os índices do vetor.
+
+Nesse caso:
+
+```text
+vet[0]
+
+vet[1]
+
+vet[2]
+```
+
+Ou seja, existem três posições.
+
+---
+
+### `de inteiro`
+
+```text
+de inteiro
+```
+
+Todos os elementos armazenados serão do tipo inteiro.
+
+---
+
+# Exemplo — Vetor Simples
+
+## Objetivo
+
+Ler três números e mostrá-los na tela.
+
+---
+
+## Código
+
+```text
+algoritmo "Vetor"
+
+var
+
+vet: vetor[0..2] de inteiro
+
+inicio
+
+escreva("Digite um número: ")
+leia(vet[0])
+
+escreva("Digite um número: ")
+leia(vet[1])
+
+escreva("Digite um número: ")
+leia(vet[2])
+
+escreval("")
+escreval("Os números digitados foram: ",
+          vet[0], " ",
+          vet[1], " ",
+          vet[2])
+
+fimalgoritmo
+```
+
+---
+
+## Explicação Linha por Linha
+
+### Primeira leitura
+
+```text
+leia(vet[0])
+```
+
+O primeiro número será armazenado na posição `0`.
+
+---
+
+### Segunda leitura
+
+```text
+leia(vet[1])
+```
+
+O segundo número será armazenado na posição `1`.
+
+---
+
+### Terceira leitura
+
+```text
+leia(vet[2])
+```
+
+O terceiro número será armazenado na posição `2`.
+
+---
+
+### Na impressão
+
+```text
+vet[0]
+
+vet[1]
+
+vet[2]
+```
+
+Cada posição do vetor é exibida.
+
+---
+
+## Problema desse algoritmo
+
+Embora utilize um vetor, ainda estamos acessando cada posição manualmente.
+
+Quando o vetor possui:
+
+```text
+100 posições
+```
+
+Isso se torna inviável.
+
+Por isso, utilizamos estruturas de repetição.
+
+---
+
+# Vetor Utilizando `PARA`
+
+## Objetivo
+
+Cadastrar cinco colaboradores.
+
+---
+
+## Código
+
+```text
+algoritmo "Colaboradores"
+
+var
+
+nome: vetor[0..4] de caractere
+i: inteiro
+
+inicio
+
+para i de 0 ate 4 faca
+
+   escreva("Digite o nome do colaborador: ")
+   leia(nome[i])
+
+fimpara
+
+escreval("")
+
+para i de 0 ate 4 faca
+
+   escreval("O nome dos nossos novos colaboradores é: ", nome[i])
+
+fimpara
+
+fimalgoritmo
+```
+
+---
+
+## Como funciona?
+
+Na primeira repetição:
+
+```text
+i = 0
+```
+
+O programa lê:
+
+```text
+nome[0]
+```
+
+Depois:
+
+```text
+i = 1
+```
+
+Lê:
+
+```text
+nome[1]
+```
+
+E assim sucessivamente até:
+
+```text
+nome[4]
+```
+
+O mesmo acontece durante a impressão.
+
+Isso elimina a necessidade de escrever:
+
+```text
+nome1
+
+nome2
+
+nome3
+
+nome4
+
+nome5
+```
+
+---
+
+# Exemplo Sem Vetor
+
+Imagine calcular a média de oito alunos.
+
+Seria necessário criar:
+
+```text
+media1
+
+media2
+
+media3
+
+media4
+
+media5
+
+media6
+
+media7
+
+media8
+```
+
+Depois seria necessário ler cada variável individualmente.
+
+Em seguida, somar uma por uma.
+
+O algoritmo ficaria muito grande e difícil de manter.
+
+---
+
+# Média da Turma Utilizando Vetor
+
+## Objetivo
+
+Calcular a média de oito alunos utilizando apenas um vetor.
+
+---
+
+## Código
+
+```text
+algoritmo "Media da Turma"
+
+var
+
+md: vetor[0..7] de real
+soma, media: real
+i: inteiro
+
+inicio
+
+escreval("Digite as médias dos alunos:")
+escreval("")
+
+soma <- 0
+
+para i de 0 ate 7 faca
+
+   leia(md[i])
+
+   soma <- soma + md[i]
+
+fimpara
+
+media <- soma / 8
+
+escreval("")
+escreval("A média da turma é de: ", media)
+
+fimalgoritmo
+```
+
+---
+
+## Explicação
+
+### Inicialização
+
+```text
+soma <- 0
+```
+
+A variável `soma` começa com zero para acumular todas as notas.
+
+---
+
+### Leitura
+
+```text
+leia(md[i])
+```
+
+Cada nota é armazenada em uma posição diferente do vetor.
+
+---
+
+### Acumulador
+
+```text
+soma <- soma + md[i]
+```
+
+Essa linha adiciona a nota atual ao total acumulado.
+
+### Exemplo
+
+```text
+Primeira nota = 8
+
+soma = 0 + 8 = 8
+
+Segunda nota = 7
+
+soma = 8 + 7 = 15
+
+Terceira nota = 9
+
+soma = 15 + 9 = 24
+```
+
+Esse tipo de variável é chamado de **acumulador**, pois vai acumulando os valores ao longo do laço.
+
+---
+
+### Média
+
+Depois que todas as notas foram somadas:
+
+```text
+media <- soma / 8
+```
+
+Obtém-se a média da turma.
+
+---
+
+# Somar Cinco Números — Feito por Mim
+
+## Objetivo
+
+Ler cinco números, exibi-los e mostrar a soma.
+
+---
+
+## Código
+
+```text
+algoritmo "Soma"
+
+var
+
+numero: vetor[0..4] de real
+i: inteiro
+soma: real
+
+inicio
+
+soma <- 0
+
+para i de 0 ate 4 faca
+
+   escreva("Digite o número ", i, ": ")
+   leia(numero[i])
+
+   soma <- soma + numero[i]
+
+fimpara
+
+escreval("")
+escreval("Números digitados:")
+
+para i de 0 ate 4 faca
+
+   escreval(numero[i])
+
+fimpara
+
+escreval("")
+escreval("Soma dos números = ", soma)
+
+fimalgoritmo
+```
+
+---
+
+## Explicação
+
+O primeiro `PARA` serve para:
+
+- Ler os números.
+- Armazená-los no vetor.
+- Somá-los.
+
+O segundo `PARA` apenas percorre novamente o vetor para exibir os valores digitados.
+
+É comum utilizar vários laços sobre o mesmo vetor, cada um com um objetivo diferente.
+
+---
+
+# Cadastro de Países — Feito por Mim
+
+## Objetivo
+
+Cadastrar cinco países e depois exibir todos os nomes.
+
+---
+
+## Código
+
+```text
+algoritmo "Paises"
+
+var
+
+nomePais: vetor[0..4] de caractere
+i: inteiro
+
+inicio
+
+para i de 0 ate 4 faca
+
+   escreval("Digite o nome de um país:")
+   leia(nomePais[i])
+
+fimpara
+
+escreval("")
+
+para i de 0 ate 4 faca
+
+   escreval("O nome dos países é: ", nomePais[i])
+
+fimpara
+
+fimalgoritmo
+```
+
+---
+
+## Como funciona?
+
+Primeiro laço:
+
+```text
+Ler os cinco países.
+```
+
+Segundo laço:
+
+```text
+Mostrar todos os países armazenados.
+```
+
+Os dados permanecem armazenados no vetor até o fim da execução do algoritmo.
+
+---
+
+# Matrizes
+
+Além dos vetores, existe outra estrutura muito utilizada: a **matriz**.
+
+Enquanto um vetor possui apenas **uma dimensão**, a matriz possui **duas dimensões**: linhas e colunas.
+
+Visualmente:
+
+```text
+      Colunas
+
+       0     1     2
+
+0    [ ]   [ ]   [ ]
+
+1    [ ]   [ ]   [ ]
+
+2    [ ]   [ ]   [ ]
+
+↑
+Linhas
+```
+
+Uma matriz pode ser imaginada como uma planilha do Excel, onde cada célula é identificada por uma linha e uma coluna.
+
+### Exemplo
+
+```text
+matriz[2][1]
+```
+
+Significa:
+
+- Linha `2`.
+- Coluna `1`.
+
+As matrizes são muito utilizadas para representar:
+
+- Tabelas.
+- Calendários.
+- Mapas.
+- Jogos.
+- Imagens.
+- Planilhas.
+
+Nesta aula, o foco principal foi compreender o funcionamento dos vetores, que servem como base para entender matrizes posteriormente.
+
+---
+
+# Fundamentos
+
+Vetores são estruturas de dados que permitem armazenar diversos valores do mesmo tipo utilizando uma única variável indexada.
+
+Eles tornam os algoritmos menores, mais organizados e mais simples de manter.
+
+Quando combinados com estruturas de repetição, permitem processar grandes quantidades de dados com poucas linhas de código.
+
+Por isso, vetores e matrizes são fundamentais em praticamente todas as linguagens de programação.
+
+---
+
+# Resumo
+
+Nesta aula aprendi o conceito de vetores, entendendo que eles podem armazenar vários valores utilizando uma única variável indexada.
+
+Também aprendi que, no VisualG, os vetores podem começar no índice `0` e normalmente são percorridos utilizando estruturas de repetição, como o `PARA`.
+
+Desenvolvi algoritmos para armazenar números, nomes, notas e países, percebendo como essa estrutura reduz a quantidade de código e facilita a manipulação de grandes conjuntos de dados.
+
+Além disso, tive uma introdução ao conceito de matrizes, que expandem a ideia dos vetores para duas dimensões.
+
+## Resumo Relâmpago
+
+1. Estruturas de dados organizam informações na memória do computador.
+2. Um vetor armazena vários valores do mesmo tipo em uma única variável.
+3. No VisualG, o índice de um vetor pode começar em `0`.
+4. Cada posição do vetor é acessada por um índice, como `vet[0]` e `vet[1]`.
+5. Vetores reduzem a quantidade de variáveis e deixam o código mais organizado.
+6. O comando `PARA` é uma das formas mais comuns de percorrer um vetor.
+7. Um acumulador, como `soma <- soma + vetor[i]`, permite somar todos os elementos.
+8. É possível armazenar números, textos e outros tipos de dados em vetores.
+9. Matrizes são estruturas bidimensionais, organizadas em linhas e colunas.
+10. Vetores e matrizes são fundamentais para desenvolver programas mais organizados e escaláveis.
+
